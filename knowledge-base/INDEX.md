@@ -38,7 +38,7 @@ Each category file holds rules learned from sources. Each rule notes its source 
 18. Alfie reel: why the Grok Build site is black and grey, four conversion lessons (Dec 2026)
 19. Kai Tran reel: 20 signs a design is AI slop, the pile-up test (Dec 2026)
 20. Christine reel: "$480 branding" identity system shown across contexts (Dec 2026)
-21. Crownz reel: 20 micro-interactions part 2, a catalog with specs (Dec 2026)
+R. designs_by_max reel: visual hierarchy, one big, two medium, the rest small (Oct 2026)
 
 ## Planned skill split (from sources 09 and our plan)
 - Always-on instructions: the core anti-slop rules and slop-signals list.

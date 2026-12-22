@@ -15,6 +15,7 @@ Every screen must look designed by a senior product designer, not generated. Whe
 - Shadows under colored elements are tinted with that element's color, never plain gray or black.
 
 ## Hierarchy and layout
+- On every screen and card: one big element, two medium, the rest small. Use size and color intensity to get there before adding boxes or icons.
 - Button levels: one solid primary, a soft tinted secondary, outline or text-link tertiary. Dismiss and cancel actions are quiet text links.
 - Left-align text in cards and sections. Center only short single lines (a hero headline, an empty state).
 - Spacing shows grouping: 4 to 8px between a title and its subtitle, 16 to 24px or more between groups. Never one equal gap everywhere.
