@@ -1,0 +1,22 @@
+# copy
+- Cut filler subtitles that explain why you're asking ("This helps us personalize your experience!"). The question alone is enough. [04]
+- No emoji in headings or step labels. [04]
+- Shorten price and financing lines and set them in muted text ("From £2,299 or £191.58/mo for 12mo at 0% interest"). [05]
+- Sentence case for headings and buttons ("Enter the code"), not Title Case. [07]
+- Write the shortest true instruction. "Enter the code" beats "We've sent a 6-digit verification code to your phone. Please enter it below to continue!" [04, 07]
+- No exclamation marks in UI instructions. [04, 07]
+## Headlines
+- A headline must say what the product specifically does, in words only this product could use ("The revenue CRM that thinks ahead"). Banned generic patterns: "Build faster. Ship smarter.", "Everything you need to...", "Elevate your business", "The future of X is here", "Supercharge your workflow". [09]
+- Write one plain sentence a search engine or AI overview could quote as the answer ("reads every deal and tells you where the quarter will land"). Put it near the top as the subheadline. [09]
+- Specific, provable claims beat vague feel-good lines: "#1 most downloaded book summary app" beat "Let's start your fun & easy growth!" in an A/B test. [13]
+- Plain labels beat cute copy on conversion screens: "Premium" beat "Boss Up, Go Premium". [13]
+- FAQ answers state concrete product truths and limits honestly ("Vrolen never shows a gap as zero. It marks the value as unknown."). [15]
+- Model headlines: verb + specific object, plain words: "Record your site, perfectly scrolled." / "Make the things you save useful" / "Self-running software in your own cloud". [15]
+## Offers, modals and CTAs
+- Lead with the value, not the action: "$7 off your next order" beats "One tap to activate your voucher". [16]
+- Button labels say what happens when pressed: "Order with $7 off", not "Buy Now", "Submit", or "Continue". [16]
+- Replace jargon with plain words: "Min. order $14", not "MOV $14"; no "T&Cs apply" walls in the main body. [16]
+- Deadlines as relative time near the action: "Ends in 3 days", not "valid until 12/23/2026" buried in text. [16]
+- Dismiss links are quiet and honest: "Not now" in muted text, not a bold "Close" competing with the CTA. [01, 16]
+- Avoid two-word slogan sentences ("One gateway. Every agent.") and AI-favourite words ("quiet", "real"). Write a normal sentence. [19]
+- Never invent stats. Use a real number with its source, or a [YOUR NUMBER] placeholder. [18, 19]

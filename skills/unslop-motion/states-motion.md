@@ -1,0 +1,42 @@
+# states-motion
+- Every button needs a pressed state: translate 1px down and switch to an inner shadow.
+## Spatial continuity (navigation motion)
+- Don't hard-cut between list and detail. The tapped card's image should morph into the detail page hero (shared element transition: View Transitions API or Framer Motion layoutId).
+- Back reverses the same path: the hero shrinks back into the card it came from, and the list keeps its scroll position.
+- Menus, popovers and sheets grow from the control that opened them (transform-origin at the trigger), never from screen center.
+- Always provide a reduced-motion fallback (short crossfade).
+## Value changes
+- Animate changing numbers (vertical roll with a little motion blur) instead of swapping instantly. Roll only the digits that changed.
+- Give stepped controls per-step feedback: a subtle tick sound or haptic (navigator.vibrate on mobile) per step.
+- Typed characters in code or number inputs can roll in with a short blur (about 150 to 200ms).
+- Success moments: a checkmark that draws itself (SVG stroke-dashoffset animating to 0) plus one word.
+- Error moments: shake the field once, then show the inline error (red field plus a short message). Never shake without a message.
+## Motion fundamentals
+- Press feedback: buttons and tappable cards scale to about 0.97 while pressed.
+- Never pop: anything that appears enters from scale(0.95) and opacity 0.
+- Stagger list and grid entrances by about 60ms per item (cap the total so long lists don't drag).
+- Loading: skeletons in the shape of the real layout, not spinners.
+- Exits are faster than entrances: roughly 200 to 250ms in, 150ms out. Never a 600ms close.
+- Optimistic UI: update the interface immediately (like, toggle, add to list), sync in the background, roll back with a message only if it fails.
+- Every tap gets an answer within about 100ms: press-in, then a loading state, then a result. Silence makes people tap again.
+- An optional subtle click sound on press for key actions (off when the device is muted, never loud).
+- Give a site one signature interaction (a dial nav that ticks, a stretch-and-squeeze active indicator, a page that scales back to reveal the next). One, done well, not ten.
+- Headline reveal word by word or with a short glow on the key words, once, on load.
+- Don't fade every section in on scroll. Save scroll motion for the one signature moment.
+## Micro-interaction specs
+Each gives feedback for one action and finishes in 150 to 300 ms. Always add a reduced-motion version that just changes state.
+- Download / save button: idle label, then progress (ring or fill) in place, then a checkmark that draws in, then back to idle. Disable while busy.
+- Follow button: swaps to "Following" in place, width animates, style drops from solid to outline (now secondary).
+- Notification bell: rocks once (about ±15°, 400 ms) when a new item arrives, never on a loop.
+- Voice record: the mic button gets a pulsing ring, a live waveform and an elapsed timer in tabular numbers.
+- Search: icon expands into a field and focuses it; Escape or blur with empty text collapses it.
+- Floating label: the placeholder moves up into a small label on focus or when filled, and stays visible.
+- Slider: filled track in the accent color, value bubble above the thumb while dragging, tabular numbers.
+- Upvote or like: count rolls to the new number, icon bumps (scale 1 to 1.2 to 1), update is optimistic.
+- Play/Pause: one icon morphs into the other instead of swapping.
+- File drop: dashed zone that highlights while a file hovers over it, then shows the file name and progress. Keep a "Browse" button for keyboard users.
+- Radio options as rows: the selected row gets the accent border and a filled dot; the highlight slides between rows.
+- Tooltip: appears after a short delay (about 300 ms) on hover and immediately on keyboard focus; after copying, its text changes to "Copied".
+- Drag to reorder: grab handle, lifted row scales slightly with a shadow, other rows slide out of the way. Offer move up / move down for keyboard users.
+- Password strength: segmented bar plus a text label ("Weak", "Strong") and the rule still missing. Never color alone.
+- Dropdown: menu grows from the trigger, chevron flips, hovered and keyboard-focused option tinted, selected option checked.

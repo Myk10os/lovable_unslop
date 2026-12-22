@@ -1,0 +1,31 @@
+# patterns
+## Dashboards
+- No decorative welcome banners. Replace with a greeting plus one sentence of real insight from the data ("Streams are up 12.4% on September and 24 artists need a look"). [06]
+- One hero visualization, large and top-left (about two-thirds width). Supporting KPIs go in a narrower stacked column beside it. Avoid a row of equal cards competing for attention. [06]
+- KPI cards: label, big number, delta chip with a comparison ("vs September"), optional sparkline or ring. No per-card buttons; the whole card is clickable. [06]
+- Put a legend with values under multi-series charts. Use a segmented control to switch metrics. [06]
+- When nav has many sections, use a left sidebar grouped under small section labels, with counts where useful. [06]
+- One primary action in the page header (top right), others secondary. [01, 06]
+## Landing pages
+- Start from a concept or metaphor tied to the product (a gallery wall for an art site, an instrument panel for a CRM), not a generic hero template. [09]
+- Show the real product (a dashboard preview, app screens) under or inside the hero, not abstract blobs alone. [06, 09]
+- Distinctive type does a lot of the work: a large serif or characterful display face for headlines, a clean sans for UI. [09]
+## Conversion screens (sign-up, onboarding, paywall, checkout)
+- Strip conversion screens down: logo, one clear line, one primary button, one secondary link. Decorative video or immersive imagery on a sign-up screen distracts and lowers conversion (Ring A/B test). [13]
+- The screen must answer two things instantly: what this is, and why the user benefits. [13]
+## Landing page sections (from studying top galleries) [15]
+- Hero: big headline, then the product doing something live (typing prompt, working demo) over or beside a strong image.
+- Proof right after the hero: one specific number (rolling counter, "$X of pipeline"), then a customer logo marquee.
+- Benefits headline with key nouns in the accent color, then a left list of benefit lines (thin left rule, active one highlighted on scroll) beside a product demo.
+- Audience tabs (by role) each with numeric proof ("75% less time spent prospecting").
+- Case studies titled by their result ("$2.5M in pipeline in 7 months", "4.2x ROI").
+- "How it works" as a scroll story with a progress track; each step headline is a concrete scenario, not a feature name ("Filler 2 will stop before Friday.", "Three things to fix. In this order.").
+- A value-first interactive tool (assessment, calculator) whose result attaches to the lead form.
+- Feature grid: small uppercase eyebrow, title, one sentence, three tag chips. No icon-in-a-colored-square.
+- Pricing: frame plans by who does the work ("We do it for you" vs "Your team does it") or show one fixed starting price; first-person CTA ("I want Servei").
+- Nav buttons in three levels: text link (Sign in), outline (Book a demo), solid (Try for free).
+- Proof can come before the pitch: a quiet logo wall at the very top, above the hero headline. Render every customer logo in one neutral grey at the same optical size. [18]
+- Keep the primary CTA reachable: fixed in the header on every screen. [18]
+- Case study cards: category, one big number, one line of context, "Used by" + the real customer logo. One number with a name beats star-rating quotes. [15, 18]
+- Before building any page for a new brand, define a mini brand kit first: mark, signature color plus neutrals, one display face, and the one shape motif. Every section then pulls from it. [17, 20]
+- Show work in context when presenting or selling it: the same identity on a phone, a browser tab, a profile and a physical object convinces faster than a logo on a white page. [20]

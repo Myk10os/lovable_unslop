@@ -1,0 +1,37 @@
+# Components
+## Quick action rows
+- Show 3 or 4 actions at most and put the rest behind "More". Never let actions overflow and scroll sideways.
+## List rows
+- Two lines: name in primary text, metadata in smaller muted text ("Sent by you · May 26"). Value on the right with secondary value muted beneath.
+## Buttons: depth and finish
+- A single generic drop shadow makes a button look cheap. Premium buttons layer four shadows that simulate light from above: (1) inset 1px white top highlight around 35% opacity, (2) inset 2px dark bottom shade around 20%, (3) tight 1px 2px contact shadow, (4) soft 8px 24px glow with negative spread, tinted in the button's own color, never gray.
+- Fill with a gentle top-to-bottom gradient: the top stop a few shades lighter than the base color. The gradient should be barely noticeable.
+- Pressed state: move the button down 1px and swap the outer shadows for a soft inner shadow, so it feels physically pushed.
+- Reserve this full treatment for the primary button. Secondary and tertiary buttons stay flatter so hierarchy holds.
+## Inputs and pickers
+- Match the input to the data. For a bounded number (age, quantity, weight), a ruler/tick dial with a fixed center indicator beats a generic range slider: minor tick per unit, labeled major ticks every 10.
+- Make the selected value the hero: large bold number, small muted unit label under it.
+## Product cards
+- Keep cards to what helps the decision: title, short subtitle, image, price, one action. Move legal and fine print off the card.
+- The card's button can be a compact pill ("Buy") on the price row instead of a big standalone button.
+## Verification code (OTP) inputs
+- Auto-submit when the last digit is entered; no "Verify" button. Support paste of the full code and SMS autofill (autocomplete="one-time-code").
+- Group 6-digit codes 3 and 3 with a visible gap.
+- Tiles: white on an off-white surface, active tile with a dark outline and caret.
+- Errors: tint every tile red and show a short "Wrong code" line under them, inline. Success: replace tiles with a drawn checkmark and "Verified".
+- Show where the code was sent (the masked or full number) in one muted line.
+- Product grid items: image tile (soft neutral background, rounded), then text on the page: small label ("Bestseller") in an accent, name, muted category, muted meta, price. No outer card.
+## Submit and save buttons
+- The button reports its own state in place: idle "Save changes", then "Saving..." with a small inline spinner, then a success state ("✓ Saved", green), then back to idle. No separate toast needed for a simple save.
+- Lock the button while the request runs (disabled, aria-busy) so double taps can't submit twice. Also make the server action idempotent where possible.
+- Keep the button width fixed across states so the layout doesn't jump.
+## Forms (lead and contact)
+- Floating labels; mark required with *, write "(optional)" in muted text; placeholders show a real example (e.g. "Machine 2 stops twice a shift"), not "Enter text".
+- Beside the form, a numbered "what happens next" list (01 Tell us about one line, 02 ..., 03 ...).
+## Navigation
+- Two-level nav: the active parent tab takes the sub-nav's color so parent and children read as one unit.
+## Promo modals
+- Structure: image, big value line, one muted support line, condition chips (min order), deadline line with a small accent dot, primary CTA naming the outcome, muted "Not now".
+- Turn conditions and fine print into small neutral chips instead of paragraphs.
+## Logo lockups and brand marks (nav bars, footers)
+- Symbol plus wordmark: symbol height a whole multiple of the wordmark height, wordmark vertically centered on the symbol, gap equal to one text height. Wordmarks in caps benefit from wider letter spacing.

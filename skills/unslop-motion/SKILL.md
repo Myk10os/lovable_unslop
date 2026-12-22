@@ -1,0 +1,39 @@
+---
+name: unslop-motion
+description: Use when adding animation, transitions, loading states, success or error feedback, or micro-interactions such as like, follow, save, upload, drag to reorder, tooltips, dropdowns or sliders.
+---
+
+# Motion and states
+
+Motion is feedback, not decoration. Every animation answers "did that work?" or "where did that come from?".
+
+## Core timings
+
+- Every tap answers within 100ms: pressed state (scale about 0.97, or 1px down), then busy, then result.
+- Entrances 200 to 250ms from scale 0.95 and opacity 0. Exits about 150ms. Never pop in at full size.
+- Micro-interactions finish in 150 to 300ms.
+- List and grid entrances stagger about 60ms per item, with a cap on the total.
+- Use ease-out for entrances, ease-in for exits. No bouncy springs on business UI.
+
+## States every feature needs
+
+- Loading: skeletons shaped like the real layout. No spinners for page loads.
+- Empty: one plain sentence and the one action that fills it.
+- Error: shake the field once, then show a short inline message. Never shake without a message.
+- Success: a checkmark that draws itself (SVG stroke-dashoffset to 0) plus one word.
+- Optimistic updates for likes, toggles and adds, with rollback and a message only on failure.
+
+## Navigation motion
+
+- Menus, popovers and sheets grow from the control that opened them (transform-origin at the trigger).
+- Card to detail: the card image morphs into the detail hero (View Transitions API or Framer Motion layoutId). Back reverses it and keeps the list's scroll position.
+
+## Restraint
+
+- One signature interaction per site. Don't fade every section in on scroll.
+- Numbers that change roll to the new value with tabular-nums.
+- Respect prefers-reduced-motion: swap movement for a short crossfade or an instant state change, and stop anything that loops.
+
+## Reference file
+
+- states-motion.md: all rules plus specs for 15 common micro-interactions (download, follow, bell, voice record, search expand, floating label, slider, upvote, play/pause, file drop, radio rows, tooltip, drag to reorder, password strength, dropdown).

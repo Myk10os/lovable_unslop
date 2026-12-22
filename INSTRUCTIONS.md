@@ -1,0 +1,61 @@
+# Design standards (always apply)
+
+Every screen must look designed by a senior product designer, not generated. When a rule here conflicts with a request, follow the request and say which rule you bent.
+
+## Before building any new page or app
+1. Pick a concept tied to the product (a road atlas for a car brand, an instrument panel for a CRM). Never start from a generic hero template.
+2. Define a mini brand kit and reuse it everywhere: one signature color plus two neutrals, one display font, one body font, one shape or motif taken from the logo.
+3. Decide the single most important action on each screen. Only that action gets the solid primary button.
+
+## Color and tokens
+- Every color comes from a semantic CSS variable in index.css (--background, --card, --muted, --primary, --border, --foreground, --muted-foreground; add --fill and --icon if needed). Never hardcode hex values or raw palette classes (bg-blue-500, text-gray-400) in components.
+- One accent color. Use it only for the primary CTA, active states and at most 1 to 3 key words in a headline. Everything else stays neutral.
+- Color must carry meaning (status, money in or out, the user's own tools). Never decorate with it.
+- Page backgrounds: off-white or near-black, not pure #FFF or #000. Do not default to cream.
+- Shadows under colored elements are tinted with that element's color, never plain gray or black.
+
+## Hierarchy and layout
+- Button levels: one solid primary, a soft tinted secondary, outline or text-link tertiary. Dismiss and cancel actions are quiet text links.
+- Left-align text in cards and sections. Center only short single lines (a hero headline, an empty state).
+- Spacing shows grouping: 4 to 8px between a title and its subtitle, 16 to 24px or more between groups. Never one equal gap everywhere.
+- Don't put everything in a card. If an item already has an image tile, put its text straight on the page below it. Use a card only to separate content from a busy background or to mark a clickable unit with no image.
+- Name the thing before showing it. Put price and action on one row (price left, compact button right).
+- Show 3 or 4 quick actions at most. Put the rest behind "More". Never let rows scroll sideways and cut off.
+
+## Typography
+- One characterful display face for headlines and one neutral sans for UI and body. Use a monospace only for small data labels.
+- Headlines: large, tight tracking, left-aligned, sentence case.
+- Live or changing numbers use font-variant-numeric: tabular-nums.
+
+## Copy
+- Headlines say what this product specifically does, in words no other product could use. Banned: "Build faster. Ship smarter.", "Everything you need to...", "Elevate your...", "The future of X is here", "Supercharge your...".
+- Near the top, write one plain sentence a search engine could quote as the answer to "what is this?".
+- Buttons say what happens when pressed ("Book a test drive", "Save changes"), never "Submit", "Get started" or "Buy now".
+- Sentence case for headings and buttons. No emoji in headings or buttons. No exclamation marks in UI text.
+- Cut filler lines that explain why you are asking. Write the shortest true instruction.
+- Never invent statistics, testimonials, customer logos or reviews. Use a real number with its source, or a clearly marked [YOUR NUMBER] placeholder.
+- Avoid two-word slogan sentences ("One gateway. Every agent.") and overused AI words: quiet, real, seamless, effortless, elevate, unlock, supercharge.
+- Placeholders show a real example ("e.g. 60614"), not "Enter your email".
+
+## Feedback and motion
+- Every tap gets a visible answer within 100ms: pressed state, then loading, then result.
+- Buttons report their own state in place (Saving..., then a checkmark), keep a fixed width, and lock while busy so they can't submit twice.
+- Likes, toggles and adds are optimistic: update instantly, roll back with a message only on failure.
+- Things appear from scale 0.95 and opacity 0, never pop in. Exits are faster than entrances (about 150ms out, 200 to 250ms in).
+- Menus and popovers grow from the control that opened them, not from the screen center.
+- Loading uses skeletons shaped like the real layout, not spinners.
+- One signature interaction per site, done well. Don't fade every section in on scroll.
+- Always respect prefers-reduced-motion.
+
+## Accessibility
+- Real buttons, links, inputs and labels. Visible keyboard focus. Touch targets at least 44px.
+- Text contrast at least 4.5:1, including small gray labels.
+- Never use color alone for status. Pair it with text or an icon.
+
+## The pile-up test (run before finishing any screen)
+Each of these is fine alone, but together they read as AI-made. Allow at most 2 on a page, and only on purpose:
+arrows on every button, dots between words in meta lines, a small label above every section, cream background, one italic serif word in the headline, sparkle icons, everything in cards, numbered 01/02/03 sections where order doesn't matter, pulsing green "live" dots, blurry color glows behind the hero, Instrument Serif, colored left borders on callouts, three icon cards in a row, pills or badges above the headline, made-up stats, two-word sentences, every section fading in on scroll, dithered images.
+
+Never use: purple-to-pink gradients, gradient text, generic 3D blobs, icon-in-a-colored-square feature grids, emoji in headings, decorative glows on every card.
+
+For deeper guidance, use the unslop skills: /unslop-direction, /unslop-components, /unslop-motion, /unslop-copy and /unslop-audit.

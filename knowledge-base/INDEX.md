@@ -1,0 +1,49 @@
+# UI Master Knowledge Base
+Each category file holds rules learned from sources. Each rule notes its source number.
+
+| Category | File | What goes here |
+|---|---|---|
+| Hierarchy and emphasis | hierarchy.md | Button weights, primary vs secondary, what the eye sees first |
+| Layout and spacing | layout.md | Grids, spacing scale, section rhythm, density |
+| Typography | typography.md | Type scale, weights, line length, pairing |
+| Color | color.md | Palettes, tokens, meaningful color, contrast |
+| Components | components.md | Buttons, cards, lists, tables, forms, navigation |
+| Iconography and imagery | icons-imagery.md | Icon use, logos, avatars, photos, illustration |
+| Data display | data-display.md | Numbers, money, charts, stats, tables of data |
+| Page patterns | patterns.md | Landing pages, dashboards, home screens, flows |
+| States and motion | states-motion.md | Hover, empty, loading, error, transitions |
+| Content and copy | copy.md | Labels, microcopy, headings |
+| Accessibility | accessibility.md | Contrast, targets, focus, readability |
+| References | references.md | Inspiration galleries for the research step |
+| Slop signals | slop-signals.md | What generic AI output looks like, used by the audit skill |
+
+## Sources
+01. Memorisely reel: action hierarchy on a banking home screen (Dec 2026)
+02. Code with Ania Kubow reel: four-layer button depth (Oct 2026)
+03. The Glide Studio reel: spatial continuity, card to page transitions (Nov 2026)
+04. Charles Liu reel: removing AI slop from an age picker (Nov 2026)
+05. Memorisely reel: alignment anchors and proximity in a product card (Dec 2026)
+06. Niki Aroca reel: unslopping an analytics dashboard (Dec 2026)
+07. Charles Liu reel: removing AI slop from a phone verification code screen (Nov 2026)
+08. Dzianis Kravchu reel: 10 UI motion tips (Dec 2026)
+09. seanaiux reel: 3 kinds of anti-slop skills, slop landing page examples (Dec 2026)
+10. Memorisely reel: stop adding backgrounds to cards, product grid (Dec 2026)
+11. Teseria reel: save button feedback and double-submit (Dec 2026)
+12. Memorisely reel: semantic design token naming (Nov 2026)
+13. Edward Sturm reel: A/B tests showing simple conversion screens win (Sep 2026)
+14. ux.elena reel: UX/UI inspiration sites, part 3 (Oct 2026)
+15. Gallery study: visited minimal.gallery, darkmodedesign, onepagelove, lapa.ninja, httpster, bestwebsite.gallery, hoverstat.es, designmadeingermany (Dec 21 2026)
+16. Nunes reel: voucher popup in 6 fixes (Dec 2026)
+17. James Martin reel: balancing a logo lockup using the type as the ruler (Oct 2026)
+18. Alfie reel: why the Grok Build site is black and grey, four conversion lessons (Dec 2026)
+19. Kai Tran reel: 20 signs a design is AI slop, the pile-up test (Dec 2026)
+20. Christine reel: "$480 branding" identity system shown across contexts (Dec 2026)
+21. Crownz reel: 20 micro-interactions part 2, a catalog with specs (Dec 2026)
+
+## Planned skill split (from sources 09 and our plan)
+- Always-on instructions: the core anti-slop rules and slop-signals list.
+- Skill: design direction (brand, type, color, layout, concept first).
+- Skill: components (buttons, cards, inputs, OTP, pickers, lists, dashboards).
+- Skill: motion and states.
+- Skill: copy, SEO and GEO.
+- Skill: slop audit (review a finished screen against everything).

@@ -1,0 +1,72 @@
+# Slop signals
+- A row of identical solid buttons with no clear primary action. [01]
+- Action chips that scroll sideways and get cut off at the screen edge. [01]
+- The same generic icon repeated on every list item. [01]
+- Color used as decoration rather than meaning. [01]
+- A primary button with one generic gray drop shadow (Tailwind shadow-md default) and a flat fill. [02]
+- Shadows in pure black or gray under colored buttons instead of a tinted glow. [02]
+- Hard page cuts from a card to its detail page, with no visual link between them. [03]
+- Back navigation that resets scroll to the top of the list. [03]
+- Menus and modals that pop in from the center regardless of which button opened them. [03]
+- Sparkle emoji pills ("✨ Step 3 of 7") and emoji inside headings. [04]
+- Purple gradient text and purple-to-pink gradient buttons. [04]
+- Filler subtitles like "This helps us personalize your experience!" [04]
+- Default browser range sliders for values that deserve a purpose-built control. [04]
+- Center-aligned text stacks inside cards and sections. [05]
+- Equal vertical gaps between every element, so nothing looks grouped. [05]
+- Cards crammed with fine print and a full-width button. [05]
+- Gradient hero banners on dashboards ("AI-POWERED INSIGHTS", "Welcome back!" with sparkles and decorative waveforms). [06]
+- Decorative sparkle icons in card corners. [06]
+- Full-width gradient "View details" buttons repeated on every KPI card. [06]
+- A row of identical KPI cards above the chart, with no single focal point. [06]
+- Glows and gradients added to every card surface ("polish" that is really decoration). [06]
+- Emoji or icon-in-a-circle placed above a form title (🔐, 📱). [07]
+- Title Case headings in the brand color. [07]
+- Buttons whose label ends in a sparkle ("Verify Code ✨"). [04, 07]
+- A submit button on a form that could auto-submit. [07]
+- Extra timers and helper lines nobody needs ("Code expires in 04:59"). [07]
+- Elements that pop in at full size with no scale or fade. [08]
+- Spinners where a skeleton would show the layout, and spinners after simple actions like a like or toggle (should be optimistic). [08]
+- Slow, symmetrical close animations (closing as slow as opening). [08]
+- Lists that appear all at once, or buttons with no pressed state. [02, 08]
+- The default AI landing page: dark purple or blue diagonal gradient hero, small square logo, generic two-part headline, purple CTA. [09]
+- Interchangeable headlines that could sit on any product's site. [09]
+- Box inside a box: a padded white card wrapping an image that already has its own tile. [10]
+- Every piece of content wrapped in a bordered or shadowed card. [10]
+- Gradient save buttons with emoji ("🚀 Save Changes") and decorative badges. [11]
+- Duplicate success toasts with emoji ("🎉 Address saved!" twice), from a button that gave no feedback and allowed a double submit. [11]
+- Hardcoded hex values or raw Tailwind palette classes (bg-blue-500, text-gray-400) inside components instead of semantic tokens. [12]
+- Vague motivational headlines ("Let's start your fun & easy growth!") and cute paywall titles ("Boss Up, Go Premium"). [13]
+- Background video or busy imagery behind sign-up and checkout actions. [13]
+- Feature grids of icon-in-a-colored-square + title + two lines, repeated in rows of three. [15]
+- Placeholders like "Enter your email" or "Type here" instead of a real example. [15]
+- Many competing animations with no signature idea. [15]
+- Hype copy in modals: "Woohoo!", "Hurry", "limited redemptions", emoji in the headline. [16]
+- Generic CTA labels ("Buy Now", "Submit", "Get Started") that don't say what happens. [16]
+- Fine print and jargon (MOV, T&Cs) as body paragraphs. [16]
+- Logo marks and icons sized by eye: a symbol too big or small for its text, uneven gaps between icon and label across the UI. [17]
+- Customer logos in full color and mixed sizes, so each one shouts. [18]
+- Generic testimonial cards with five stars and vague praise ("Great service, highly recommend"). [18]
+## The 20-sign pile-up test [19]
+None is bad alone; stacking them is what reads as AI. Count them on every page and allow at most 2 or 3, chosen on purpose.
+- Arrows on every button. Use an arrow only where it means "goes somewhere" (an external link), never as decoration on every CTA.
+- Middle dots between words in meta lines (A · B · C).
+- An eyebrow label above every section.
+- Cream / warm off-white background as the default.
+- One italic (often serif) word in the headline.
+- Sparkle icons, even on non-AI buttons.
+- Everything wrapped in a card. [10, 19]
+- Copy words AI overuses: "quiet", "real", "seamless", "effortless".
+- Numbered sections (01 / 02 / 03) where order doesn't matter.
+- Pulsing green "live" or "nominal" status dots on marketing pages.
+- Blurry color glows behind the hero (light with no source).
+- Instrument Serif as the display face.
+- Colored left borders on callouts and quotes.
+- Three icon cards in a row. [15, 19]
+- Pills or badges above the headline ("Backed by Y Combinator").
+- Made-up stats with no source.
+- Two-word sentences ("One gateway. Every agent.").
+- Every section fading in on scroll.
+- Dithered images as a style.
+- A different colored square or dot on every list row with no meaning behind the colors. [01, 21]
+- Strength or status shown by color alone (red / green bars with no text). [21]
