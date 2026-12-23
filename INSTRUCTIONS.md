@@ -53,6 +53,9 @@ Every screen must look designed by a senior product designer, not generated. Whe
 - Text contrast at least 4.5:1, including small gray labels.
 - Never use color alone for status. Pair it with text or an icon.
 
+## Cut before you finish
+For every element, ask what it does for the user. Remove filler rows, vague trust lines ("Trusted by innovators"), buzzword features and duplicate actions.
+
 ## The pile-up test (run before finishing any screen)
 Each of these is fine alone, but together they read as AI-made. Allow at most 2 on a page, and only on purpose:
 arrows on every button, dots between words in meta lines, a small label above every section, cream background, one italic serif word in the headline, sparkle icons, everything in cards, numbered 01/02/03 sections where order doesn't matter, pulsing green "live" dots, blurry color glows behind the hero, Instrument Serif, colored left borders on callouts, three icon cards in a row, pills or badges above the headline, made-up stats, two-word sentences, every section fading in on scroll, dithered images.

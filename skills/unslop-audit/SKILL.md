@@ -1,23 +1,32 @@
 ---
 name: unslop-audit
-description: Use when asked to review, audit, critique, polish or "unslop" a screen or page, or before calling a new page finished. Checks the design against known signs of AI-generated UI and fixes them.
+description: Use when asked to review, audit, critique, polish or "unslop" a screen or page, when given a screenshot or link and asked to improve it, or before calling a new page finished. Reviews the design through four lenses and the known signs of AI-generated UI, then fixes it.
 ---
 
 # Slop audit
 
-Review the screen as a senior designer would, then fix what you find.
+Review the screen as a senior designer would, then fix what you find. Work through the four lenses in order, then the slop checks.
 
-## Steps
+## The four lenses (details in design-principles.md)
 
-1. **Pile-up count.** Count how many of these appear: arrows on every button, dots between words, a label above every section, cream background, one italic serif word in the headline, sparkle icons, everything in cards, numbered 01/02/03 sections where order doesn't matter, pulsing green dots, blurry glows behind the hero, Instrument Serif, colored left borders, three icon cards in a row, pills above the headline, made-up stats, two-word sentences, every section fading in on scroll, dithered images. More than 2 means fix the extras.
-2. **Hard fails.** Fix any of these on sight: purple-to-pink gradients, gradient text, generic 3D blobs, icon-in-a-colored-square feature grids, emoji in headings or buttons, hardcoded hex or raw palette classes in components, several solid buttons competing on one screen, centered text in cards, the same icon on every row, colors with no meaning, color-only status.
-3. **Hierarchy.** Is there exactly one obvious primary action? Are secondary actions visibly quieter?
-4. **Spacing.** Are related items tight and groups clearly separated? Is anything boxed that doesn't need a box?
-5. **Copy.** Could the headline sit on any other product's site? Do buttons say what happens? Is any stat invented?
-6. **States.** Do buttons show pressed, busy and done? Are there loading skeletons, empty states and inline errors?
-7. **Accessibility.** Contrast at least 4.5:1, real buttons and labels, visible focus, 44px targets, reduced motion respected.
-8. **Report and fix.** List what you found in plain words, grouped by severity, then make the fixes. Say which pile-up items you kept on purpose.
+1. **Looks.** Is the hierarchy clear (one big, two medium, the rest small)? Are type, spacing and color taken from a small scale? Is the typography comfortable to read?
+2. **Ease.** Is it obvious within a few seconds what this is and where to click? Is there exactly one primary action, with secondary actions visibly quieter? Do controls look clickable and give feedback?
+3. **Stand out.** Is there one memorable moment, usually on the main action? Does the page have a concept of its own, or could it belong to any product?
+4. **Cut.** For each element, what user outcome does it support? Remove filler rows, vague trust lines, buzzword features and duplicate actions.
 
-## Reference file
+## Slop checks
 
+5. **Pile-up count.** Count how many of these appear: arrows on every button, dots between words, a label above every section, cream background, one italic serif word in the headline, sparkle icons, everything in cards, numbered 01/02/03 sections where order doesn't matter, pulsing green dots, blurry glows behind the hero, Instrument Serif, colored left borders, three icon cards in a row, pills above the headline, made-up stats, two-word sentences, every section fading in on scroll, dithered images. More than 2 means fix the extras.
+6. **Hard fails.** Fix any of these on sight: purple-to-pink gradients, gradient text, generic 3D blobs, icon-in-a-colored-square feature grids, emoji in headings or buttons, hardcoded hex or raw palette classes in components, several solid buttons competing on one screen, centered text in cards, the same icon on every row, colors with no meaning, color-only status.
+7. **Copy.** Could the headline sit on any other product's site? Do buttons say what happens? Is any stat invented?
+8. **States.** Do buttons show pressed, busy and done? Are there loading skeletons, empty states and inline errors?
+9. **Accessibility.** Contrast at least 4.5:1, real buttons and labels, visible focus, 44px targets, reduced motion respected.
+
+## Report and fix
+
+List what you found under each lens in plain words, most important first, then make the fixes. Say which pile-up items you kept on purpose and what you cut.
+
+## Reference files
+
+- design-principles.md: the four lenses in detail.
 - slop-signals.md: the full list of signals with examples.

@@ -14,6 +14,7 @@ Each category file holds rules learned from sources. Each rule notes its source 
 | States and motion | states-motion.md | Hover, empty, loading, error, transitions |
 | Content and copy | copy.md | Labels, microcopy, headings |
 | Accessibility | accessibility.md | Contrast, targets, focus, readability |
+| Design principles | design-principles.md | The four review lenses: Looks, Ease, Stand out, Cut |
 | Legal and launch | legal-compliance.md | Policies, consent, data, embeds, honest content, laws to check |
 | References | references.md | Inspiration galleries for the research step |
 | Slop signals | slop-signals.md | What generic AI output looks like, used by the audit skill |
@@ -42,6 +43,7 @@ Each category file holds rules learned from sources. Each rule notes its source 
 21. Crownz reel: 20 micro-interactions part 2, a catalog with specs (Dec 2026)
 22. designs_by_max reel: visual hierarchy, one big, two medium, the rest small (Oct 2026)
 23. Niki Aroca reel: 20 things to check so your site doesn't get sued (Nov 2026)
+24. buildwithkiran.ai reel: nine design classics as skills, grouped as Looks, Ease, Stand out, Cut (Dec 2026)
 
 ## Planned skill split (from sources 09 and our plan)
 - Always-on instructions: the core anti-slop rules and slop-signals list.

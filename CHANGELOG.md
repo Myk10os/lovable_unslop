@@ -1,5 +1,8 @@
 # Changelog
 
+## 2026-12-23
+- Source 24: unslop-audit now reviews through four lenses (Looks, Ease, Stand out, Cut) with a new reference file, design-principles.md. Added a short "Cut before you finish" section to INSTRUCTIONS.md. Re-import unslop-audit and re-paste INSTRUCTIONS.md.
+
 ## 2026-12-22 (update 2)
 - Source 23: new skill unslop-launch-check (privacy, consent, policy pages, accessibility, honest content, laws to check) and new rules file legal-compliance.md. Import the new skill and re-paste INSTRUCTIONS.md (one new line pointing to it).
 

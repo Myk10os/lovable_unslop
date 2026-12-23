@@ -1,0 +1,24 @@
+# Design principles in four lenses
+Run every review through four lenses, in this order: Looks, Ease, Stand out, Cut.
+These summarize widely known design principles in plain words. They are not quotes from the books.
+
+## Looks: does it look intentional?
+- Hierarchy comes from size, weight and color, not from more boxes. One big, two medium, the rest small.
+- Use a limited scale for type, spacing and color, and pick from it instead of inventing new values.
+- Typography carries the page: comfortable line length (about 45 to 75 characters), generous line height for body text, tight for big headlines, and a clear difference between heading levels.
+
+## Ease: is it obvious what to do?
+- Each screen should be self-evident. If someone has to stop and think about where to click, fix the screen, not the user.
+- People scan rather than read. Put the key words first, break text into short chunks, and make clickable things look clickable.
+- Show what can be done (affordances and signifiers), map controls to what they affect, constrain choices that would cause errors, and give feedback for every action.
+- Speak the user's language, keep things consistent with the platforms they already use, prevent errors before showing error messages, and let people undo.
+- Follow platform conventions for navigation, touch target size and system controls (for example Apple's Human Interface Guidelines on iOS) instead of reinventing them.
+
+## Stand out: is there something people will remember?
+- Pick one or two moments to make delightful, usually the main action. Give them a clear trigger, rules, feedback and an end state (for example, the CTA turns into a checkmark when the action succeeds).
+- Distinctiveness comes from the concept, the brand kit and one signature interaction, not from adding decoration.
+
+## Cut: what doesn't earn its place?
+- For every element, ask what user outcome it supports. If no one can say, remove it.
+- Remove filler rows, vague trust lines ("Trusted by innovators"), buzzword features ("AI-powered synergy engine") and duplicate actions.
+- Fewer, better things: one primary action, three to four options at most, one message per section. Simplicity is a decision about what to leave out.

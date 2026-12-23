@@ -23,7 +23,7 @@ PLAN = {
     "unslop-components": ["components.md", "data-display.md"],
     "unslop-motion": ["states-motion.md"],
     "unslop-copy": ["copy.md"],
-    "unslop-audit": ["slop-signals.md"],
+    "unslop-audit": ["slop-signals.md", "design-principles.md"],
     "unslop-launch-check": ["legal-compliance.md"],
 }
 
