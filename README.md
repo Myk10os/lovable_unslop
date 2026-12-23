@@ -8,7 +8,7 @@ Design rules that stop Lovable from producing generic, AI-looking UI. They are b
 
 Copy everything in [`INSTRUCTIONS.md`](INSTRUCTIONS.md) and paste it into Lovable under **Project settings → Instructions** (or **Workspace settings → Instructions** to cover every project). It is about 5,500 characters, under Lovable's 10,000 limit.
 
-**2. Add the five skills (load only when needed)**
+**2. Add the six skills (load only when needed)**
 
 In Lovable go to **Workspace settings → Skills → Add**, then use one of these:
 
@@ -19,10 +19,11 @@ In Lovable go to **Workspace settings → Skills → Add**, then use one of thes
   - `https://github.com/Myk10os/lovable_unslop/tree/main/skills/unslop-motion`
   - `https://github.com/Myk10os/lovable_unslop/tree/main/skills/unslop-copy`
   - `https://github.com/Myk10os/lovable_unslop/tree/main/skills/unslop-audit`
+  - `https://github.com/Myk10os/lovable_unslop/tree/main/skills/unslop-launch-check`
 
 Only workspace owners and admins can add skills. To try it, open a project and type `/unslop-audit review this page`.
 
-## The five skills
+## The six skills
 
 | Skill | Use it for |
 |---|---|
@@ -31,6 +32,7 @@ Only workspace owners and admins can add skills. To try it, open a project and t
 | `unslop-motion` | Animation, loading, success and error states, micro-interactions |
 | `unslop-copy` | Headlines, button labels, form text, offers, FAQs |
 | `unslop-audit` | Reviewing a finished page and fixing what looks AI-made |
+| `unslop-launch-check` | Before going live: privacy, consent, policy pages, accessibility, honest content (not legal advice) |
 
 ## When this repo changes
 
@@ -40,7 +42,7 @@ Lovable copies a skill when you add it and does not pull later changes by itself
 
 ```
 INSTRUCTIONS.md          paste into Lovable (always on)
-skills/                  the five Lovable skills (SKILL.md + reference files)
+skills/                  the six Lovable skills (SKILL.md + reference files)
 dist/                    the same skills as ready-to-upload ZIPs
 knowledge-base/
   INDEX.md               categories and the list of sources

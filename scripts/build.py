@@ -24,6 +24,7 @@ PLAN = {
     "unslop-motion": ["states-motion.md"],
     "unslop-copy": ["copy.md"],
     "unslop-audit": ["slop-signals.md"],
+    "unslop-launch-check": ["legal-compliance.md"],
 }
 
 # Quotes from other companies' sites, replaced with generic examples.

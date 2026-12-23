@@ -1,5 +1,8 @@
 # Changelog
 
+## 2026-12-22 (update 2)
+- Source 23: new skill unslop-launch-check (privacy, consent, policy pages, accessibility, honest content, laws to check) and new rules file legal-compliance.md. Import the new skill and re-paste INSTRUCTIONS.md (one new line pointing to it).
+
 ## 2026-12-22 (update 1)
 - Source 22: "one big, two medium, the rest small" hierarchy rule. Added to INSTRUCTIONS.md and to unslop-direction (hierarchy.md). Re-paste the instructions and re-import unslop-direction.
 

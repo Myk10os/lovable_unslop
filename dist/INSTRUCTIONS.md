@@ -59,4 +59,6 @@ arrows on every button, dots between words in meta lines, a small label above ev
 
 Never use: purple-to-pink gradients, gradient text, generic 3D blobs, icon-in-a-colored-square feature grids, emoji in headings, decorative glows on every card.
 
-For deeper guidance, use the unslop skills: /unslop-direction, /unslop-components, /unslop-motion, /unslop-copy and /unslop-audit.
+Before publishing, run /unslop-launch-check (privacy, consent, policies, accessibility, honest content).
+
+For deeper guidance, use the unslop skills: /unslop-direction, /unslop-components, /unslop-motion, /unslop-copy, /unslop-audit and /unslop-launch-check.
