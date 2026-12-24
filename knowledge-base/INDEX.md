@@ -15,6 +15,7 @@ Each category file holds rules learned from sources. Each rule notes its source 
 | Content and copy | copy.md | Labels, microcopy, headings |
 | Accessibility | accessibility.md | Contrast, targets, focus, readability |
 | Design principles | design-principles.md | The four review lenses: Looks, Ease, Stand out, Cut |
+| Verification | verification.md | "Done when" specs and testing the real result |
 | Legal and launch | legal-compliance.md | Policies, consent, data, embeds, honest content, laws to check |
 | References | references.md | Inspiration galleries for the research step |
 | Slop signals | slop-signals.md | What generic AI output looks like, used by the audit skill |
@@ -44,6 +45,7 @@ Each category file holds rules learned from sources. Each rule notes its source 
 22. designs_by_max reel: visual hierarchy, one big, two medium, the rest small (Oct 2026)
 23. Niki Aroca reel: 20 things to check so your site doesn't get sued (Nov 2026)
 24. buildwithkiran.ai reel: nine design classics as skills, grouped as Looks, Ease, Stand out, Cut (Dec 2026)
+25. uxpapa reel: write "Done when" checks first, test with fresh eyes, never let the builder grade itself (Dec 2026)
 
 ## Planned skill split (from sources 09 and our plan)
 - Always-on instructions: the core anti-slop rules and slop-signals list.

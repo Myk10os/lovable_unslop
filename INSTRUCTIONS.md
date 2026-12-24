@@ -53,6 +53,10 @@ Every screen must look designed by a senior product designer, not generated. Whe
 - Text contrast at least 4.5:1, including small gray labels.
 - Never use color alone for status. Pair it with text or an icon.
 
+## Done means tested
+- Before building a feature, write its "Done when" checks. Always include: fits a 375px phone with the main button visible, empty and error data show a next step (never blank, NaN or undefined), and it works with the keyboard alone.
+- Never say "done", "works" or "fixed" without opening the result and checking those cases. Say what you could not test. Use /unslop-verify.
+
 ## Cut before you finish
 For every element, ask what it does for the user. Remove filler rows, vague trust lines ("Trusted by innovators"), buzzword features and duplicate actions.
 
@@ -64,4 +68,4 @@ Never use: purple-to-pink gradients, gradient text, generic 3D blobs, icon-in-a-
 
 Before publishing, run /unslop-launch-check (privacy, consent, policies, accessibility, honest content).
 
-For deeper guidance, use the unslop skills: /unslop-direction, /unslop-components, /unslop-motion, /unslop-copy, /unslop-audit and /unslop-launch-check.
+For deeper guidance, use the unslop skills: /unslop-direction, /unslop-components, /unslop-motion, /unslop-copy, /unslop-audit, /unslop-verify and /unslop-launch-check.

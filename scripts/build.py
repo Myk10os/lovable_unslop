@@ -25,6 +25,7 @@ PLAN = {
     "unslop-copy": ["copy.md"],
     "unslop-audit": ["slop-signals.md", "design-principles.md"],
     "unslop-launch-check": ["legal-compliance.md"],
+    "unslop-verify": ["verification.md"],
 }
 
 # Quotes from other companies' sites, replaced with generic examples.

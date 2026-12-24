@@ -1,5 +1,8 @@
 # Changelog
 
+## 2026-12-23 (update 2)
+- Source 25: new skill unslop-verify (write "Done when" checks before building, then test the real result at 375px, with empty and error data, and by keyboard) and a "Done means tested" section in INSTRUCTIONS.md. Import unslop-verify and re-paste INSTRUCTIONS.md.
+
 ## 2026-12-23
 - Source 24: unslop-audit now reviews through four lenses (Looks, Ease, Stand out, Cut) with a new reference file, design-principles.md. Added a short "Cut before you finish" section to INSTRUCTIONS.md. Re-import unslop-audit and re-paste INSTRUCTIONS.md.
 
