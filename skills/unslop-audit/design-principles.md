@@ -22,3 +22,10 @@ These summarize widely known design principles in plain words. They are not quot
 - For every element, ask what user outcome it supports. If no one can say, remove it.
 - Remove filler rows, vague trust lines ("Trusted by innovators"), buzzword features ("AI-powered synergy engine") and duplicate actions.
 - Fewer, better things: one primary action, three to four options at most, one message per section. Simplicity is a decision about what to leave out.
+
+## Ease: reaching things (Fitts's Law)
+- The time to hit a target grows with distance and shrinks with size. Make frequent and primary actions big and close to where the user's eye and hand already are.
+- Put the next step right after the last input: the submit button directly under the last field, the edit action next to the data it edits.
+- Screen edges and corners are the easiest targets on desktop. Anything docked to an edge (a sidebar, a bottom bar, a menu button) must reach the very edge with no dead gap.
+- Bigger helps, but with diminishing returns. Make targets comfortably large (at least 44px) rather than oversized.
+- Keep destructive actions (delete, remove, cancel subscription) away from the actions people use most. Put them behind a menu or at the far end, styled quietly, and confirm or allow undo.

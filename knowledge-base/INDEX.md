@@ -46,6 +46,7 @@ Each category file holds rules learned from sources. Each rule notes its source 
 23. Niki Aroca reel: 20 things to check so your site doesn't get sued (Nov 2026)
 24. buildwithkiran.ai reel: nine design classics as skills, grouped as Looks, Ease, Stand out, Cut (Dec 2026)
 25. uxpapa reel: write "Done when" checks first, test with fresh eyes, never let the builder grade itself (Dec 2026)
+26. designdifferently.co reel: Fitts's Law, edges, target size, and keeping delete away from frequent actions (Dec 2026)
 
 ## Planned skill split (from sources 09 and our plan)
 - Always-on instructions: the core anti-slop rules and slop-signals list.

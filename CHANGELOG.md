@@ -1,5 +1,8 @@
 # Changelog
 
+## 2026-12-24
+- Source 26: Fitts's Law rules added to design-principles.md (unslop-audit), plus row-action and submit-placement rules in components.md (unslop-components). One new line in INSTRUCTIONS.md. Re-import unslop-audit and unslop-components and re-paste INSTRUCTIONS.md.
+
 ## 2026-12-23 (update 2)
 - Source 25: new skill unslop-verify (write "Done when" checks before building, then test the real result at 375px, with empty and error data, and by keyboard) and a "Done means tested" section in INSTRUCTIONS.md. Import unslop-verify and re-paste INSTRUCTIONS.md.
 

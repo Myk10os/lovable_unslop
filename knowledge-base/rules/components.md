@@ -35,3 +35,5 @@
 - Turn conditions and fine print into small neutral chips instead of paragraphs. [16]
 ## Logo lockups and brand marks (nav bars, footers)
 - Symbol plus wordmark: symbol height a whole multiple of the wordmark height, wordmark vertically centered on the symbol, gap equal to one text height. Wordmarks in caps benefit from wider letter spacing. [17]
+- Row actions: one primary action as a visible button (e.g. Preview or Open), a small icon for the second most common one, and everything else, including delete, in a "..." menu set apart from them. Never place delete between frequent actions. [26]
+- Form submit buttons sit directly under the last field, the full width of the form on mobile. [26]

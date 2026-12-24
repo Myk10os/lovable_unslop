@@ -21,6 +21,7 @@ Every screen must look designed by a senior product designer, not generated. Whe
 - Spacing shows grouping: 4 to 8px between a title and its subtitle, 16 to 24px or more between groups. Never one equal gap everywhere.
 - Don't put everything in a card. If an item already has an image tile, put its text straight on the page below it. Use a card only to separate content from a busy background or to mark a clickable unit with no image.
 - Name the thing before showing it. Put price and action on one row (price left, compact button right).
+- Put the next action close to where the user just was (submit directly under the last field). Keep delete and other destructive actions away from frequent ones, behind a menu.
 - Show 3 or 4 quick actions at most. Put the rest behind "More". Never let rows scroll sideways and cut off.
 
 ## Typography
