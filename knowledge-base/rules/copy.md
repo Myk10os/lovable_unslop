@@ -20,3 +20,4 @@
 - Dismiss links are quiet and honest: "Not now" in muted text, not a bold "Close" competing with the CTA. [01, 16]
 - Avoid two-word slogan sentences ("One gateway. Every agent.") and AI-favourite words ("quiet", "real"). Write a normal sentence. [19]
 - Never invent stats. Use a real number with its source, or a [YOUR NUMBER] placeholder. [18, 19]
+- A CTA can name the benefit instead of the action when the benefit is the reason to click ("Go fog-free", "Get your weekends back"), as long as it is clear what happens next. [27]

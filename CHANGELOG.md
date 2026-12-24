@@ -1,5 +1,8 @@
 # Changelog
 
+## 2026-12-24 (update 2)
+- Source 27: palette taken from the product's world, photography carrying physical brands, benefit-led CTAs. Reference files only (unslop-direction, unslop-copy); no need to re-import yet.
+
 ## 2026-12-24
 - Source 26: Fitts's Law rules added to design-principles.md (unslop-audit), plus row-action and submit-placement rules in components.md (unslop-components). One new line in INSTRUCTIONS.md. Re-import unslop-audit and unslop-components and re-paste INSTRUCTIONS.md.
 
