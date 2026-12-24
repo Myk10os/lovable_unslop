@@ -44,6 +44,7 @@ Every screen must look designed by a senior product designer, not generated. Whe
 - Buttons report their own state in place (Saving..., then a checkmark), keep a fixed width, and lock while busy so they can't submit twice.
 - Likes, toggles and adds are optimistic: update instantly, roll back with a message only on failure.
 - Things appear from scale 0.95 and opacity 0, never pop in. Exits are faster than entrances (about 150ms out, 200 to 250ms in).
+- Card hover is a small lift (scale about 1.01) with ease-out over about 300ms, the same on every card. Never scale big cards 1.05.
 - Menus and popovers grow from the control that opened them, not from the screen center.
 - Loading uses skeletons shaped like the real layout, not spinners.
 - One signature interaction per site, done well. Don't fade every section in on scroll.

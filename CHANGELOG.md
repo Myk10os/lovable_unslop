@@ -1,5 +1,8 @@
 # Changelog
 
+## 2026-12-24 (update 3)
+- Source 28: card hover rules (scale about 1.01, ease-out over about 300ms, one move for every card) in states-motion.md, unslop-motion SKILL.md and INSTRUCTIONS.md. Re-import unslop-motion and re-paste INSTRUCTIONS.md.
+
 ## 2026-12-24 (update 2)
 - Source 27: palette taken from the product's world, photography carrying physical brands, benefit-led CTAs. Reference files only (unslop-direction, unslop-copy); no need to re-import yet.
 

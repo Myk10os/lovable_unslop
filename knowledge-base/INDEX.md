@@ -48,6 +48,7 @@ Each category file holds rules learned from sources. Each rule notes its source 
 25. uxpapa reel: write "Done when" checks first, test with fresh eyes, never let the builder grade itself (Dec 2026)
 26. designdifferently.co reel: Fitts's Law, edges, target size, and keeping delete away from frequent actions (Dec 2026)
 27. anitabusinesss reel: Fathum goggle brand shown across tote, flyer, website and billboard (Dec 2026)
+28. metic.studio_official reel: card hover grows about 1% with an ease-out curve, the same on every card (Dec 2026)
 
 ## Planned skill split (from sources 09 and our plan)
 - Always-on instructions: the core anti-slop rules and slop-signals list.

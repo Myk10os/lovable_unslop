@@ -13,6 +13,10 @@
 - Error moments: shake the field once, then show the inline error (red field plus a short message). Never shake without a message. [07, 08]
 ## Motion fundamentals
 - Press feedback: buttons and tappable cards scale to about 0.97 while pressed. [08]
+- Hover on cards is a lift, not a jump: scale about 1.01 (on a 400 px card that is about 2 px per edge). Scale 1.05 makes big cards leap and shove their neighbours visually. [28]
+- The bigger the element, the smaller the hover scale. Small chips and icons can take more; full-width cards take almost none. [28]
+- Use one hover move for every card in the product, same scale and timing everywhere. Consistency is what makes it feel calm. [28]
+- Hover and other user-triggered transitions use ease-out (starts fast, lands soft), for example cubic-bezier(0, 0, 0.5, 1) over about 300 ms. ease-in-out feels laggy because it starts slow right when the user acts. [28]
 - Never pop: anything that appears enters from scale(0.95) and opacity 0. [08]
 - Stagger list and grid entrances by about 60ms per item (cap the total so long lists don't drag). [08]
 - Loading: skeletons in the shape of the real layout, not spinners. [08]
