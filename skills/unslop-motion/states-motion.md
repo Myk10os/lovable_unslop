@@ -44,3 +44,16 @@ Each gives feedback for one action and finishes in 150 to 300 ms. Always add a r
 - Drag to reorder: grab handle, lifted row scales slightly with a shadow, other rows slide out of the way. Offer move up / move down for keyboard users.
 - Password strength: segmented bar plus a text label ("Weak", "Strong") and the rule still missing. Never color alone.
 - Dropdown: menu grows from the trigger, chevron flips, hovered and keyboard-focused option tinted, selected option checked.
+## Named hover and focus details
+Give small interactions short names, so a brief can ask for one by name. Use one or two per site, on the main actions, not on everything.
+- Diagonal arrow: on hover, the arrow in a link or button moves a few pixels up and to the right, toward where it leads.
+- Label swap: on hover, the button label slides up and out while a copy slides in from below.
+- Fill sweep: on hover, a fill sweeps across an outline button from one side, and the text color flips to stay readable.
+- Joining dashes: a dashed outline joins into a solid line on hover, so the button looks ready.
+- Quarter-turn: a plus or chevron rotates 90 degrees when its panel opens.
+- Struck slot: an unavailable option (a booked time, a sold-out size) stays visible, greyed, with a line struck through it, and is not clickable. Say why in text for screen readers.
+- Focus arrow: when an email field gets focus, an arrow slides into its submit button to show the next step.
+- Label cursor: over a whole clickable card, the cursor becomes a small pill that names the action ("Read", "View"). Desktop only, and the card still needs a visible link for keyboard and touch users.
+- Drip underline: a link underline grows in from the left on hover instead of appearing at once.
+- Logo hop: one piece of the logo moves on hover. Keep it to the logo, once per hover.
+

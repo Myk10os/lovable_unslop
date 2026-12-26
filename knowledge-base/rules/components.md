@@ -37,3 +37,4 @@
 - Symbol plus wordmark: symbol height a whole multiple of the wordmark height, wordmark vertically centered on the symbol, gap equal to one text height. Wordmarks in caps benefit from wider letter spacing. [17]
 - Row actions: one primary action as a visible button (e.g. Preview or Open), a small icon for the second most common one, and everything else, including delete, in a "..." menu set apart from them. Never place delete between frequent actions. [26]
 - Form submit buttons sit directly under the last field, the full width of the form on mobile. [26]
+- Show unavailable options instead of hiding them: grey them out, strike them through, make them unclickable and give the reason in text ("Booked", "Sold out"). Hiding them makes people think the list is broken. [29]

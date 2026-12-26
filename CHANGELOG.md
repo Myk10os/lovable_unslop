@@ -1,5 +1,8 @@
 # Changelog
 
+## 2026-12-26
+- Source 29: a list of named hover and focus details in states-motion.md, a rule for showing unavailable options in components.md, and one line in unslop-motion SKILL.md. Re-import unslop-motion and unslop-components.
+
 ## 2026-12-24 (update 3)
 - Source 28: card hover rules (scale about 1.01, ease-out over about 300ms, one move for every card) in states-motion.md, unslop-motion SKILL.md and INSTRUCTIONS.md. Re-import unslop-motion and re-paste INSTRUCTIONS.md.
 
