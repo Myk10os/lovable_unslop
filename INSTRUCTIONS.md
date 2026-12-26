@@ -55,6 +55,11 @@ Every screen must look designed by a senior product designer, not generated. Whe
 - Text contrast at least 4.5:1, including small gray labels.
 - Never use color alone for status. Pair it with text or an icon.
 
+## How to work on a change
+- If a request can be read two ways, or the page, section or content is unclear, ask first or state the reading you took.
+- Change only what was asked. When fixing one section, keep every other section exactly as it is (layout, colors, fonts, copy, spacing). Mention other problems you notice instead of fixing them.
+- Build the least that solves it. No extra sections, features or variants nobody asked for.
+
 ## Done means tested
 - Before building a feature, write its "Done when" checks. Always include: fits a 375px phone with the main button visible, empty and error data show a next step (never blank, NaN or undefined), and it works with the keyboard alone.
 - Never say "done", "works" or "fixed" without opening the result and checking those cases. Say what you could not test. Use /unslop-verify.

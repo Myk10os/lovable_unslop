@@ -1,5 +1,8 @@
 # Changelog
 
+## 2026-12-26 (update 3)
+- Source 31: working rules for changes (ask before assuming, change only what was asked, build the least that solves it) added to verification.md, unslop-verify SKILL.md and a new short section in INSTRUCTIONS.md. Re-import unslop-verify and re-paste INSTRUCTIONS.md.
+
 ## 2026-12-26 (update 2)
 - Source 30: three galleries added to references.md (landdding, recent.design, 60fps.design), a short guide to which gallery fits which job, and a pointer to public design skills to learn from. Reference file only (unslop-direction); no need to re-import yet.
 

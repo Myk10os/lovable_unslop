@@ -7,6 +7,12 @@ description: Use before building a new feature or flow (to write its "Done when"
 
 Done means tested, not written. Never report a feature as done, working or fixed without checking it this way.
 
+## Before changing anything
+
+- If the request can be read two ways, or the page, section or content is unclear, ask or state the reading you took.
+- Change only what was asked. When fixing one section, every other section stays exactly as it was. Mention other problems instead of fixing them.
+- Build the least that solves it: no extra sections, features or variants.
+
 ## Before building
 
 1. Write a short spec for the feature in `specs/<feature>.md` with a "Done when" checklist of 3 to 7 plain checks a stranger could test.

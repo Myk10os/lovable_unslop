@@ -51,6 +51,7 @@ Each category file holds rules learned from sources. Each rule notes its source 
 28. metic.studio_official reel: card hover grows about 1% with an ease-out curve, the same on every card (Dec 2026)
 29. thedzianis reel: eleven named micro-interactions to ask AI for (diagonal arrow, struck slot, label cursor and more) (Dec 2026)
 30. uiux_suprith post: five design resources for AI work (60fps.design, recent.design, landdding and more) (Dec 2026)
+31. brieftea reel: the four-rule CLAUDE.md based on Andrej Karpathy's notes (ask first, keep it simple, change only what was asked, verify) (Dec 2026)
 
 ## Planned skill split (from sources 09 and our plan)
 - Always-on instructions: the core anti-slop rules and slop-signals list.

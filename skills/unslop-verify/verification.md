@@ -11,3 +11,12 @@ An AI builder will say "done" without checking. Done means the result was looked
 - Actually look at the result: open the preview or take screenshots at phone and desktop widths, click through the flow, tab through it. If something can't be checked in a browser, say so instead of assuming it works.
 - Report each check as PASS or FAIL with where it fails (screen width, step, input), then fix the fails and test again.
 - Never write "done", "works as expected" or "fixed" for anything that wasn't checked. Say what was tested and what wasn't.
+
+## How to work on a change
+Adapted for design work from a widely used CLAUDE.md that sets four working rules for AI coding tools.
+- Ask before assuming. If a request can be read two ways, show both and ask, or state which reading you took. If something is unclear (which page, which section, what content), ask before building.
+- Do the least that solves it. No extra sections, features, settings or variants nobody asked for. If a simpler design does the job, say so.
+- Change only what was asked. Asked to fix one section, leave the rest of the page exactly as it is: same layout, colors, fonts, copy and spacing. Don't "tidy up" neighbouring sections. If you notice another problem, mention it and wait.
+- Every changed line should trace back to the request. Remove only what your own change made unused.
+- Turn the request into checks before building ("Done when"), give a short plan with a check after each step, and test against the checks before saying done.
+
