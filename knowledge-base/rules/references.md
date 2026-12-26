@@ -10,11 +10,23 @@ Before designing a page, look at 3 to 5 real examples of the same page type and 
 - bestwebsite.gallery: award-level picks plus a Links feed of tools.
 - hoverstat.es: signature interactions and hover states.
 - designmadeingermany.de: now an award site; industrial, Swiss-style restraint.
+- landdding.com: daily curated landing pages, filter by category, tag and color. [30]
+- recent.design: new shots across web, interface, branding and motion, plus launch videos, OG images, App Store screenshots and app icons. [30]
+- 60fps.design: short clips of real iOS app animations, filterable by gesture (drag, long press, swipe) and by pattern (empty state, error state, onboarding). Use it for mobile motion and for states. It also has an MCP server for AI agents. [30]
+
+## Pick the gallery by the job [30]
+- A landing page or website section: landdding, lapa.ninja, onepagelove, minimal.gallery.
+- Motion, gestures and app states: 60fps.design, hoverstat.es.
+- Social images, app store screenshots or icons: recent.design.
 
 ## Blocked for the cloud browser
-land-book.com, fontsinuse.com, siteinspire.com (open them in your own browser).
+land-book.com (blocked again in Dec 2026), fontsinuse.com, siteinspire.com (open them in your own browser). [14, 15, 30]
 
 ## Tools and resources found
 - buttons.joshwcomeau.com: button sound design.
 - microinteractions.dev: microinteraction examples in CSS and JS.
 - animejs.com/editor: animation editor.
+
+## Other design skills to learn from [30]
+recent.design/skills lists public design skills for AI agents (polish and critique passes, web design guidelines, animation vocabulary, color systems). Read them for ideas to merge into ours, in our own words. Don't copy their text.
+

@@ -1,5 +1,8 @@
 # Changelog
 
+## 2026-12-26 (update 2)
+- Source 30: three galleries added to references.md (landdding, recent.design, 60fps.design), a short guide to which gallery fits which job, and a pointer to public design skills to learn from. Reference file only (unslop-direction); no need to re-import yet.
+
 ## 2026-12-26
 - Source 29: a list of named hover and focus details in states-motion.md, a rule for showing unavailable options in components.md, and one line in unslop-motion SKILL.md. Re-import unslop-motion and unslop-components.
 
