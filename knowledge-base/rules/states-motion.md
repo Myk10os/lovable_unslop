@@ -57,3 +57,11 @@ Give small interactions short names, so a brief can ask for one by name. Use one
 - Drip underline: a link underline grows in from the left on hover instead of appearing at once. [29]
 - Logo hop: one piece of the logo moves on hover. Keep it to the logo, once per hover. [29]
 
+## Gestures, springs and interruption [34]
+- Show feedback the moment the press starts, not when it ends. During a drag, the element follows the pointer 1:1 the whole time and keeps the offset from where it was grabbed. [34]
+- Every animation can be interrupted: if someone grabs a closing sheet, it follows the finger instead of finishing first. Start each new animation from the element's current position, never jump to the end state. [34]
+- Anything the user can drag, swipe or throw uses spring motion, not fixed-length CSS transitions. Default to springs with no bounce; add a little bounce only after a flick or throw. [34]
+- When a drag ends, keep the finger's speed and work out where it was heading, then snap to the nearest stop from that point (how good bottom sheets and carousels feel). [34]
+- At an edge, resist more the further someone pulls (rubber-banding) instead of stopping dead. Wait for about 10px of movement before deciding the drag direction. [34]
+- Things leave the way they came: a panel that slides in from the right closes to the right. [03, 34]
+- Never use linear easing for UI transitions; it feels mechanical. Use ease-out or a spring. [28, 34]

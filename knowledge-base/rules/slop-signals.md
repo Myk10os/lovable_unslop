@@ -70,3 +70,4 @@ None is bad alone; stacking them is what reads as AI. Count them on every page a
 - Dithered images as a style.
 - A different colored square or dot on every list row with no meaning behind the colors. [01, 21]
 - Strength or status shown by color alone (red / green bars with no text). [21]
+- Quick audit flags: body text under 16px, three or more different corner radii on one page, linear easing on transitions. Each one reads as unconsidered. [34]

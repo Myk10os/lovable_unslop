@@ -7,3 +7,7 @@
 - Tightening a big headline can keep it on one line in the same width, which reads as one solid shape. Check headlines at real widths so a single word does not drop to its own line. [32]
 - Emphasize at most 1 to 3 key words in a headline with the accent color. The single italic serif word is now an AI tell: use it rarely, never with Instrument Serif. Never a whole gradient headline. [15, 19]
 - A tiny uppercase mono eyebrow can name a section ("HOW WE START"), but only on one or two key sections, not every one. [15, 19]
+- Line height also scales with size: tight on big display text (about 1.05 to 1.1), comfortable on body text (about 1.5). [34]
+- Build hierarchy from weight, size and line height together, not size alone. [34]
+- Body text is at least 16px. 14px body text is too small to read comfortably. [34]
+- Size type and spacing in rem so the layout grows with the user's text size setting instead of breaking. [34]

@@ -1,5 +1,8 @@
 # Changelog
 
+## 2026-12-28 (update 2)
+- Source 34: gestures and springs (states-motion.md), floating layers (components.md), line height and 16px body minimum (typography.md), undo and wayfinding (design-principles.md), reduced transparency and contrast (accessibility.md), quick audit flags (slop-signals.md). Lines added to INSTRUCTIONS.md, unslop-motion and unslop-audit. Re-import unslop-motion, unslop-audit, unslop-components, unslop-direction and re-paste INSTRUCTIONS.md.
+
 ## 2026-12-28
 - Source 33: rules for turning a flat data screen into a working screen (list and detail, data drawn on the real object, one big number, tabs for secondary readings, action context, accent only for current or attention) in data-display.md, plus one line in unslop-components SKILL.md. Re-import unslop-components.
 

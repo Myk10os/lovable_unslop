@@ -14,6 +14,7 @@ Motion is feedback, not decoration. Every animation answers "did that work?" or 
 - Micro-interactions finish in 150 to 300ms.
 - List and grid entrances stagger about 60ms per item, with a cap on the total.
 - Use ease-out for entrances, ease-in for exits. No bouncy springs on business UI.
+- Drags, swipes and sheets: follow the pointer 1:1, use springs (no bounce by default, a little only after a flick), stay interruptible, keep the release speed and snap to the nearest stop, rubber-band at edges. Never linear easing.
 - Card hover: scale about 1.01 with cubic-bezier(0, 0, 0.5, 1) over about 300ms, identical on every card. Bigger elements get smaller hover scales. ease-in-out feels laggy on hover because it starts slow.
 - Use named details from the reference file (diagonal arrow, label swap, fill sweep, struck slot, label cursor and others) on the main actions only, one or two per site. Every hover detail needs a keyboard focus version, and touch screens must work without it.
 

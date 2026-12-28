@@ -29,3 +29,9 @@ These summarize widely known design principles in plain words. They are not quot
 - Screen edges and corners are the easiest targets on desktop. Anything docked to an edge (a sidebar, a bottom bar, a menu button) must reach the very edge with no dead gap.
 - Bigger helps, but with diminishing returns. Make targets comfortably large (at least 44px) rather than oversized.
 - Keep destructive actions (delete, remove, cancel subscription) away from the actions people use most. Put them behind a menu or at the far end, styled quietly, and confirm or allow undo.
+
+## Forgiveness and wayfinding [34]
+- Offer undo for everyday slips. Ask for confirmation only before destructive actions that can't be undone; confirming everything trains people to click through. [34]
+- Every screen answers: where am I, where can I go, what's here, and how do I get out. Never trap the user. [34]
+- Name navigation items for what they contain ("Contracts", "Reports"), not vague umbrellas ("Home", "Hub"). [34]
+- Feedback comes in four kinds: status, completion, warning and error. Validate inline as people type, not only on submit. [34]

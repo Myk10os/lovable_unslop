@@ -38,3 +38,9 @@
 - Row actions: one primary action as a visible button (e.g. Preview or Open), a small icon for the second most common one, and everything else, including delete, in a "..." menu set apart from them. Never place delete between frequent actions. [26]
 - Form submit buttons sit directly under the last field, the full width of the form on mobile. [26]
 - Show unavailable options instead of hiding them: grey them out, strike them through, make them unclickable and give the reason in text ("Booked", "Sold out"). Hiding them makes people think the list is broken. [29]
+
+## Floating layers: toolbars, sheets, modals [34]
+- Floating toolbars and sheets can be translucent (background blur plus a semi-opaque fill) with content scrolling under them. Never put a light translucent layer on top of another one; text stops being readable. [34]
+- Use a dimming backdrop only for a task that blocks the page (a modal). A side panel people use alongside the page gets no dimming. [34]
+- Where content scrolls under a sticky header, use a soft fade at the edge instead of a hard 1px border. [34]
+- Text on translucent surfaces needs higher contrast and slightly heavier weight than on solid ones. [34]

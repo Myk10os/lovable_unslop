@@ -28,6 +28,7 @@ Every screen must look designed by a senior product designer, not generated. Whe
 - One characterful display face for headlines and one neutral sans for UI and body. Use a monospace only for small data labels.
 - Headlines: large, left-aligned, sentence case. Letter spacing scales with size: big display type slightly tighter (about -0.015em at 80px), 0 around 40px, small titles slightly looser (about +0.01em at 20px). Never one tight value on every heading.
 - Live or changing numbers use font-variant-numeric: tabular-nums.
+- Body text at least 16px. Line height tight on big headings (about 1.1), about 1.5 on body. Use one corner radius scale (two or three values at most) across the page.
 
 ## Copy
 - Headlines say what this product specifically does, in words no other product could use. Banned: "Build faster. Ship smarter.", "Everything you need to...", "Elevate your...", "The future of X is here", "Supercharge your...".
@@ -44,6 +45,7 @@ Every screen must look designed by a senior product designer, not generated. Whe
 - Buttons report their own state in place (Saving..., then a checkmark), keep a fixed width, and lock while busy so they can't submit twice.
 - Likes, toggles and adds are optimistic: update instantly, roll back with a message only on failure.
 - Things appear from scale 0.95 and opacity 0, never pop in. Exits are faster than entrances (about 150ms out, 200 to 250ms in).
+- Never linear easing. Anything draggable uses springs with no bounce and can be grabbed mid-animation.
 - Card hover is a small lift (scale about 1.01) with ease-out over about 300ms, the same on every card. Never scale big cards 1.05.
 - Menus and popovers grow from the control that opened them, not from the screen center.
 - Loading uses skeletons shaped like the real layout, not spinners.
