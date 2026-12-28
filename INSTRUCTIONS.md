@@ -26,7 +26,7 @@ Every screen must look designed by a senior product designer, not generated. Whe
 
 ## Typography
 - One characterful display face for headlines and one neutral sans for UI and body. Use a monospace only for small data labels.
-- Headlines: large, tight tracking, left-aligned, sentence case.
+- Headlines: large, left-aligned, sentence case. Letter spacing scales with size: big display type slightly tighter (about -0.015em at 80px), 0 around 40px, small titles slightly looser (about +0.01em at 20px). Never one tight value on every heading.
 - Live or changing numbers use font-variant-numeric: tabular-nums.
 
 ## Copy

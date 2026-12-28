@@ -13,7 +13,7 @@ Use this before building or restyling a whole page. The goal is a page that look
 2. **Pick one concept** tied to what the product does (a road atlas for a car brand, an instrument panel for a CRM, a gallery wall for an art site). Write it in one sentence and let it decide the hero and the signature interaction.
 3. **Write the mini brand kit** into index.css and tailwind config before building sections:
    - One signature color plus two neutrals, mapped to semantic tokens (--primary, --background, --card, --muted, --border, --foreground, --muted-foreground, plus --fill and --icon if needed). See color.md.
-   - One display font and one body font. See typography.md.
+   - One display font and one body font, with a letter-spacing scale per heading size (big display slightly tighter, small titles slightly looser, body at 0). See typography.md.
    - One shape or motif taken from the logo mark, reused in dividers, crops or banners. See icons-imagery.md.
 4. **Plan the sections** from patterns.md. For each section, decide the one thing it must say and make sure no other section repeats it.
 5. **Set hierarchy** on every screen: one solid primary action, quieter secondary and tertiary actions. See hierarchy.md.

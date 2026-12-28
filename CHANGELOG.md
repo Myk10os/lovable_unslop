@@ -1,5 +1,8 @@
 # Changelog
 
+## 2026-12-27
+- Source 32: letter spacing now scales with heading size instead of one tight value (typography.md, unslop-direction SKILL.md, INSTRUCTIONS.md). Replaces the old blanket "tight tracking" line. Re-import unslop-direction and re-paste INSTRUCTIONS.md.
+
 ## 2026-12-26 (update 3)
 - Source 31: working rules for changes (ask before assuming, change only what was asked, build the least that solves it) added to verification.md, unslop-verify SKILL.md and a new short section in INSTRUCTIONS.md. Re-import unslop-verify and re-paste INSTRUCTIONS.md.
 
