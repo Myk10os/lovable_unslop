@@ -11,3 +11,4 @@
 - Build hierarchy from weight, size and line height together, not size alone.
 - Body text is at least 16px. 14px body text is too small to read comfortably.
 - Size type and spacing in rem so the layout grows with the user's text size setting instead of breaking.
+- The gaps between letters grow as type gets bigger, so the very largest headlines (about 64px and up) can be tightened further than the table above, to about -0.02em to -0.04em with wide grotesks like Inter. Stop before letters touch, and never carry that value down to smaller headings or body text.

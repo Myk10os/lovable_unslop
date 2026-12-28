@@ -1,5 +1,8 @@
 # Changelog
 
+## 2026-12-28 (update 5)
+- Source 37: very large headlines (64px and up) may tighten to about -0.02em to -0.04em with wide grotesks; the size-based scale from source 32 still applies below that (typography.md). Reference file only (unslop-direction).
+
 ## 2026-12-28 (update 4)
 - Source 36: real items as the hero visual for collection products (patterns.md), other free design skills and 21st.dev (references.md). Reference files only (unslop-direction); re-import with the source 35 batch.
 
