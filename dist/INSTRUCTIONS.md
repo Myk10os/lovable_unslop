@@ -6,6 +6,8 @@ Every screen must look designed by a senior product designer, not generated. Whe
 1. Pick a concept tied to the product (a road atlas for a car brand, an instrument panel for a CRM). Never start from a generic hero template.
 2. Define a mini brand kit and reuse it everywhere: one signature color plus two neutrals, one display font, one body font, one shape or motif taken from the logo.
 3. Decide the single most important action on each screen. Only that action gets the solid primary button.
+4. Keep the chrome quiet (neutrals and one accent). Put rich color and detail into one or two content moments, like a product render or a chart drawn with care.
+5. When fixing an existing screen, match the size of the fix to the problem: polish a mostly good screen, never redesign it just to make it different.
 
 ## Color and tokens
 - Every color comes from a semantic CSS variable in index.css (--background, --card, --muted, --primary, --border, --foreground, --muted-foreground; add --fill and --icon if needed). Never hardcode hex values or raw palette classes (bg-blue-500, text-gray-400) in components.

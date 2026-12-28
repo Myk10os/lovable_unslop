@@ -55,6 +55,7 @@ Each category file holds rules learned from sources. Each rule notes its source 
 32. metic.studio_official reel: letter spacing that scales with headline size (tighter at 80px, looser at 19px) (Dec 2026)
 33. pierredelcourr reel: logistics dashboard redesign (list and detail, data drawn on the real object, one big number) (Dec 2026)
 34. mahircb22 reel: Emil Kowalski's free Apple Design skill (springs, interruptible motion, materials, type, forgiveness); read from the repo (Dec 2026)
+35. canwebuildthis reel: skit about the free "unslop" skill by Damir Sokolovsky; read from the repo (quiet chrome, triage, direction, charts) (Dec 2026)
 
 ## Planned skill split (from sources 09 and our plan)
 - Always-on instructions: the core anti-slop rules and slop-signals list.

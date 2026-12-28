@@ -12,3 +12,4 @@
 ## Proportion from type
 - Derive sizes and gaps from the type's own units. In a logo lockup, size the symbol to a whole multiple of the wordmark's height and use the wordmark's height or letter thickness as the gap between symbol and text. [17]
 - In UI, icons beside text are sized to the text (icon height about equal to the line height, centered on the cap height), and the gap between icon and label is a fixed step (4 to 8px), the same everywhere. [17]
+- Put every margin, padding, gap and fixed height on a 4px grid. Remove one-off values (13px, 7px, 31px). [35]

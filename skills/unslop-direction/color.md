@@ -12,3 +12,5 @@
 - Color only where it carries meaning the user needs (recognizing their own tools, status). On a restrained page, third-party brand icons may keep their colors while everything else stays neutral.
 - The primary CTA is the brightest, highest-contrast element on every screen (on dark UI that can be a white pill). Nothing else competes with it.
 - Take the brand palette from the product's own world (pool teal for swim gear, soil and leaf tones for a garden brand) so photos and UI feel like one thing. Sample it from the hero photography.
+- In apps and dashboards, backgrounds, surfaces, borders and text stay neutral; people look at them for hours. The color lives in the accent, the charts and the content moments. Landing pages can tint surfaces more.
+- On dark themes, show depth with surface steps and hairline borders, not shadows.

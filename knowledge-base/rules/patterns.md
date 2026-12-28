@@ -2,7 +2,7 @@
 ## Dashboards
 - No decorative welcome banners. Replace with a greeting plus one sentence of real insight from the data ("Streams are up 12.4% on September and 24 artists need a look"). [06]
 - One hero visualization, large and top-left (about two-thirds width). Supporting KPIs go in a narrower stacked column beside it. Avoid a row of equal cards competing for attention. [06]
-- KPI cards: label, big number, delta chip with a comparison ("vs September"), optional sparkline or ring. No per-card buttons; the whole card is clickable. [06]
+- KPI cards: label, big number, delta with a comparison ("vs September"). No sparklines, mini bars or icons added as decoration; a card shows an object only when it is the thing the number counts. No per-card buttons; the whole card is clickable. [06, 35]
 - Put a legend with values under multi-series charts. Use a segmented control to switch metrics. [06]
 - When nav has many sections, use a left sidebar grouped under small section labels, with counts where useful. [06]
 - One primary action in the page header (top right), others secondary. [01, 06]
@@ -29,3 +29,11 @@
 - Case study cards: category, one big number, one line of context, "Used by" + the real customer logo. One number with a name beats star-rating quotes. [15, 18]
 - Before building any page for a new brand, define a mini brand kit first: mark, signature color plus neutrals, one display face, and the one shape motif. Every section then pulls from it. [17, 20]
 - Show work in context when presenting or selling it: the same identity on a phone, a browser tab, a profile and a physical object convinces faster than a logo on a white page. [20]
+
+## Write a direction before designing [35]
+Five short lines, taken from what the product does, never from trends:
+- Product: what it does and for whom, in one sentence.
+- Character: two or three concrete words ("calm, exact, a little warm"). Clean, modern, sleek, minimal and premium are banned because they describe every template.
+- World: the place or material the product belongs to (paper and ink for notes, instruments at night for monitoring). It tints the neutrals and picks the accent and the visual.
+- Moments: the one or two places where rich color and detail go.
+- Signature: one small detail only this product has, used consistently. [35]

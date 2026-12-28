@@ -21,3 +21,6 @@
 - Avoid two-word slogan sentences ("One gateway. Every agent.") and AI-favourite words ("quiet", "real"). Write a normal sentence.
 - Never invent stats. Use a real number with its source, or a [YOUR NUMBER] placeholder.
 - A CTA can name the benefit instead of the action when the benefit is the reason to click ("Go fog-free", "Get your weekends back"), as long as it is clear what happens next.
+- No greeting headlines ("Welcome back, Sam!"). The title names the page or the period ("October 2026").
+- Labels, buttons, headlines and captions end without a period. Only multi-sentence paragraphs keep them.
+- Mock data inside a product preview looks real and plausible. Proof on a marketing page (customer counts, ratings, quotes, logos) comes only from the client; leave a marked placeholder instead of inventing it.

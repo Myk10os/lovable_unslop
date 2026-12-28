@@ -71,3 +71,4 @@ None is bad alone; stacking them is what reads as AI. Count them on every page a
 - A different colored square or dot on every list row with no meaning behind the colors.
 - Strength or status shown by color alone (red / green bars with no text).
 - Quick audit flags: body text under 16px, three or more different corner radii on one page, linear easing on transitions. Each one reads as unconsidered.
+- The template look after a cleanup: a plain grey page, Inter, white text and one accent button, on a product whose world is warm or bright. Clean but anonymous is the next template.

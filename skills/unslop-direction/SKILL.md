@@ -10,7 +10,7 @@ Use this before building or restyling a whole page. The goal is a page that look
 ## Steps
 
 1. **Research first.** Name 3 to 5 real, well-designed sites of the same page type. Note how each handles the hero, proof, layout, type and imagery. Galleries that help are listed in references.md.
-2. **Pick one concept** tied to what the product does (a road atlas for a car brand, an instrument panel for a CRM, a gallery wall for an art site). Write it in one sentence and let it decide the hero and the signature interaction.
+2. **Write the direction** in five lines: product, character (concrete words, never clean, modern, sleek, minimal or premium), world, moments (where the rich color goes), signature (one detail only this product has). See patterns.md. Then **pick one concept** tied to what the product does (a road atlas for a car brand, an instrument panel for a CRM, a gallery wall for an art site). Write it in one sentence and let it decide the hero and the signature interaction.
 3. **Write the mini brand kit** into index.css and tailwind config before building sections:
    - One signature color plus two neutrals, mapped to semantic tokens (--primary, --background, --card, --muted, --border, --foreground, --muted-foreground, plus --fill and --icon if needed). See color.md.
    - One display font and one body font, with a letter-spacing scale per heading size (big display slightly tighter, small titles slightly looser, body at 0). See typography.md.

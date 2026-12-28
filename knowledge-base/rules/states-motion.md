@@ -65,3 +65,5 @@ Give small interactions short names, so a brief can ask for one by name. Use one
 - At an edge, resist more the further someone pulls (rubber-banding) instead of stopping dead. Wait for about 10px of movement before deciding the drag direction. [34]
 - Things leave the way they came: a panel that slides in from the right closes to the right. [03, 34]
 - Never use linear easing for UI transitions; it feels mechanical. Use ease-out or a spring. [28, 34]
+- Name the properties you transition (color, background, opacity, transform), never "transition all". Never animate width, height, top, left or large blurs; they stutter. [35]
+- No looping pulse, shimmer or breathing glow on anything that is not live. At most one entrance on page load. [35]

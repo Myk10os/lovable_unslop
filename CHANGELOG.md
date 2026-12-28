@@ -1,5 +1,8 @@
 # Changelog
 
+## 2026-12-28 (update 3)
+- Source 35: quiet chrome and triage (design-principles.md), the five-line direction (patterns.md), 4px grid, nested radius, neutral app surfaces, chart hierarchy, copy rules, motion rules, template look. KPI cards no longer allow decorative sparklines (changed from source 06). Two new steps in INSTRUCTIONS.md, direction step in unslop-direction, triage in unslop-audit. Re-import unslop-direction, unslop-audit, unslop-components, unslop-motion and re-paste INSTRUCTIONS.md.
+
 ## 2026-12-28 (update 2)
 - Source 34: gestures and springs (states-motion.md), floating layers (components.md), line height and 16px body minimum (typography.md), undo and wayfinding (design-principles.md), reduced transparency and contrast (accessibility.md), quick audit flags (slop-signals.md). Lines added to INSTRUCTIONS.md, unslop-motion and unslop-audit. Re-import unslop-motion, unslop-audit, unslop-components, unslop-direction and re-paste INSTRUCTIONS.md.
 

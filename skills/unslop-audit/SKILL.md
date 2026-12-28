@@ -7,6 +7,10 @@ description: Use when asked to review, audit, critique, polish or "unslop" a scr
 
 Review the screen as a senior designer would, then fix what you find. Work through the four lenses in order, then the slop checks.
 
+## First, triage
+
+Heavy slop: full redesign. Mostly designed: polish only what the audit found and keep the brand, palette, type and layout. Already good: two or three small suggestions, then stop.
+
 ## The four lenses (details in design-principles.md)
 
 1. **Looks.** Is the hierarchy clear (one big, two medium, the rest small)? Are type, spacing and color taken from a small scale? Is the typography comfortable to read?

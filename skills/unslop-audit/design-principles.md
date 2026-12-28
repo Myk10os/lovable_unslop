@@ -35,3 +35,7 @@ These summarize widely known design principles in plain words. They are not quot
 - Every screen answers: where am I, where can I go, what's here, and how do I get out. Never trap the user.
 - Name navigation items for what they contain ("Contracts", "Reports"), not vague umbrellas ("Home", "Hub").
 - Feedback comes in four kinds: status, completion, warning and error. Validate inline as people type, not only on submit.
+
+## Quiet chrome, rich moments
+- Slop spreads color and effects over the chrome: backgrounds, buttons, borders, labels. Keep the chrome quiet (tinted neutrals and one accent) and put the richness into one or two content moments, like a product render, a chart drawn with care or an image from the product's world.
+- Triage before changing anything. Heavy slop gets the full redesign. A mostly designed screen gets polish only, keeping its brand, palette, type and layout. A good screen gets two or three small suggestions at most. Never change a good screen just to make it different.

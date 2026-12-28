@@ -44,3 +44,4 @@
 - Use a dimming backdrop only for a task that blocks the page (a modal). A side panel people use alongside the page gets no dimming.
 - Where content scrolls under a sticky header, use a soft fade at the edge instead of a hard 1px border.
 - Text on translucent surfaces needs higher contrast and slightly heavier weight than on solid ones.
+- Nested corners: an inner radius equals the outer radius minus the padding between them (never below 4px). Rough sizes: controls 8 to 10px, cards 12 to 16px, panels 14 to 20px. Not everything is a pill.
