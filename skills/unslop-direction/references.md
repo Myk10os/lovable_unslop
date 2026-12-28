@@ -29,4 +29,5 @@ land-book.com (blocked again in Dec 2026), fontsinuse.com, siteinspire.com (open
 
 ## Other design skills to learn from
 recent.design/skills lists public design skills for AI agents (polish and critique passes, web design guidelines, animation vocabulary, color systems). Read them for ideas to merge into ours, in our own words. Don't copy their text.
-
+- Other free design skills seen so far: unslop by Damir Sokolovsky (audit, triage, nine fix passes; CC BY 4.0), UI UX Pro Max (a searchable library of named styles and reasoning rules; MIT), Emil Kowalski's skills including Apple Design (MIT).
+- 21st.dev: community components and heroes, each with a prompt you can copy into an AI builder. Good for borrowing a structure fast. Change the content, type and colors afterwards, or many sites end up with the same hero.

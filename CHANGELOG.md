@@ -1,5 +1,8 @@
 # Changelog
 
+## 2026-12-28 (update 4)
+- Source 36: real items as the hero visual for collection products (patterns.md), other free design skills and 21st.dev (references.md). Reference files only (unslop-direction); re-import with the source 35 batch.
+
 ## 2026-12-28 (update 3)
 - Source 35: quiet chrome and triage (design-principles.md), the five-line direction (patterns.md), 4px grid, nested radius, neutral app surfaces, chart hierarchy, copy rules, motion rules, template look. KPI cards no longer allow decorative sparklines (changed from source 06). Two new steps in INSTRUCTIONS.md, direction step in unslop-direction, triage in unslop-audit. Re-import unslop-direction, unslop-audit, unslop-components, unslop-motion and re-paste INSTRUCTIONS.md.
 

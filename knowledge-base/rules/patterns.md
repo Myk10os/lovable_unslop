@@ -37,3 +37,4 @@ Five short lines, taken from what the product does, never from trends:
 - World: the place or material the product belongs to (paper and ink for notes, instruments at night for monitoring). It tints the neutrals and picks the accent and the visual.
 - Moments: the one or two places where rich color and detail go.
 - Signature: one small detail only this product has, used consistently. [35]
+- When the product is a collection of things (books, products, listings, places, work samples), make the real items the hero visual, not an abstract graphic. A shelf of actual covers says more than a gradient. [35, 36]
