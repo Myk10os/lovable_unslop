@@ -18,6 +18,7 @@ Build each component so it carries only what helps the user decide or act, and s
 - Cards: title, short subtitle, image, price and one compact action on the price row. Move fine print off the card. No card around an image that already has a tile.
 - List rows: name on line one, muted metadata on line two, value on the right. Use a logo, avatar or file type as the row icon, not the same generic icon on every row.
 - KPI tiles: label, big number, delta with what it's compared to. The whole tile is clickable. No per-tile buttons.
+- Detail screens for one record: list of records on the left, the selected record in the main area with its name large, its key number big near the title, and the real object shown with the data drawn on it when there is one. Secondary readings go behind tabs. See data-display.md.
 - Modals and offers: lead with the value, conditions as small neutral chips, deadline as relative time, a CTA that names the outcome, a quiet "Not now".
 - Logo lockups: symbol height a whole multiple of the wordmark height, gap equal to the wordmark height.
 

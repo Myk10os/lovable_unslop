@@ -1,5 +1,8 @@
 # Changelog
 
+## 2026-12-28
+- Source 33: rules for turning a flat data screen into a working screen (list and detail, data drawn on the real object, one big number, tabs for secondary readings, action context, accent only for current or attention) in data-display.md, plus one line in unslop-components SKILL.md. Re-import unslop-components.
+
 ## 2026-12-27
 - Source 32: letter spacing now scales with heading size instead of one tight value (typography.md, unslop-direction SKILL.md, INSTRUCTIONS.md). Replaces the old blanket "tight tracking" line. Re-import unslop-direction and re-paste INSTRUCTIONS.md.
 
