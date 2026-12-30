@@ -58,6 +58,7 @@ Each category file holds rules learned from sources. Each rule notes its source 
 35. canwebuildthis reel: skit about the free "unslop" skill by Damir Sokolovsky; read from the repo (quiet chrome, triage, direction, charts) (Dec 2026)
 36. cindiezhu reel: three tools for AI slop sites (unslop, UI UX Pro Max, 21st.dev) with a Folio Room before and after (Dec 2026)
 37. zentiogrid reel: tight optical tracking on giant headlines (-0.04em) (Dec 2026)
+38. charles.unemployed reel: 10 high-craft transitions AI won't do unless you ask (edge glow, arc paths, squash and stretch, text morph, stagger, genie, icon swap, odometer, icon to search, checkmark) (Dec 2026)
 
 ## Planned skill split (from sources 09 and our plan)
 - Always-on instructions: the core anti-slop rules and slop-signals list.

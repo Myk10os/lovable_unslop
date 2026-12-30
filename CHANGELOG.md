@@ -1,5 +1,8 @@
 # Changelog
 
+## 2026-12-30
+- Source 38: new section "Transitions AI skips unless asked" (text morph, arc path, squash and stretch, edge glow, genie) in states-motion.md, and source 38 tags merged into the odometer, checkmark, stagger, search and icon swap rules. Edge glow is the one looping glow allowed, only while the product is actively working (fits the source 35 no-looping-glow rule). One line added to unslop-motion. Re-import unslop-motion.
+
 ## 2026-12-28 (update 5)
 - Source 37: very large headlines (64px and up) may tighten to about -0.02em to -0.04em with wide grotesks; the size-based scale from source 32 still applies below that (typography.md). Reference file only (unslop-direction).
 

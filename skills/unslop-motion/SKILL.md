@@ -16,6 +16,7 @@ Motion is feedback, not decoration. Every animation answers "did that work?" or 
 - Use ease-out for entrances, ease-in for exits. No bouncy springs on business UI.
 - Drags, swipes and sheets: follow the pointer 1:1, use springs (no bounce by default, a little only after a flick), stay interruptible, keep the release speed and snap to the nearest stop, rubber-band at edges. Never linear easing.
 - Card hover: scale about 1.01 with cubic-bezier(0, 0, 0.5, 1) over about 300ms, identical on every card. Bigger elements get smaller hover scales. ease-in-out feels laggy on hover because it starts slow.
+- AI builders skip high-craft transitions unless asked. When a screen has one key moment, pick one from the reference file (text morph on a status button, arc path into a cart, squash and stretch on a toggle, edge glow while AI works, genie into a saved place) and build it well. Never several on one screen.
 - Use named details from the reference file (diagonal arrow, label swap, fill sweep, struck slot, label cursor and others) on the main actions only, one or two per site. Every hover detail needs a keyboard focus version, and touch screens must work without it.
 
 ## States every feature needs

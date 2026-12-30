@@ -6,7 +6,7 @@
 - Menus, popovers and sheets grow from the control that opened them (transform-origin at the trigger), never from screen center.
 - Always provide a reduced-motion fallback (short crossfade).
 ## Value changes
-- Animate changing numbers (vertical roll with a little motion blur) instead of swapping instantly. Roll only the digits that changed.
+- Animate changing numbers (vertical roll with a little motion blur) instead of swapping instantly. Roll only the digits that changed. Works on slider readouts too (an odometer).
 - Give stepped controls per-step feedback: a subtle tick sound or haptic (navigator.vibrate on mobile) per step.
 - Typed characters in code or number inputs can roll in with a short blur (about 150 to 200ms).
 - Success moments: a checkmark that draws itself (SVG stroke-dashoffset animating to 0) plus one word.
@@ -18,7 +18,7 @@
 - Use one hover move for every card in the product, same scale and timing everywhere. Consistency is what makes it feel calm.
 - Hover and other user-triggered transitions use ease-out (starts fast, lands soft), for example cubic-bezier(0, 0, 0.5, 1) over about 300 ms. ease-in-out feels laggy because it starts slow right when the user acts.
 - Never pop: anything that appears enters from scale(0.95) and opacity 0.
-- Stagger list and grid entrances by about 60ms per item (cap the total so long lists don't drag).
+- Stagger list and grid entrances by about 60ms per item (cap the total so long lists don't drag). The same goes for a button that opens into several smaller actions: they fan out one after another from the button and fold back in reverse.
 - Loading: skeletons in the shape of the real layout, not spinners.
 - Exits are faster than entrances: roughly 200 to 250ms in, 150ms out. Never a 600ms close.
 - Optimistic UI: update the interface immediately (like, toggle, add to list), sync in the background, roll back with a message only if it fails.
@@ -37,7 +37,7 @@ Each gives feedback for one action and finishes in 150 to 300 ms. Always add a r
 - Floating label: the placeholder moves up into a small label on focus or when filled, and stays visible.
 - Slider: filled track in the accent color, value bubble above the thumb while dragging, tabular numbers.
 - Upvote or like: count rolls to the new number, icon bumps (scale 1 to 1.2 to 1), update is optimistic.
-- Play/Pause: one icon morphs into the other instead of swapping.
+- Play/Pause, menu/close and similar pairs: one icon turns into the other instead of a hard swap. If the shapes can't morph, cross-fade them with a slight scale and a small blur (a few pixels on the icon only) so it reads as one change.
 - File drop: dashed zone that highlights while a file hovers over it, then shows the file name and progress. Keep a "Browse" button for keyboard users.
 - Radio options as rows: the selected row gets the accent border and a filled dot; the highlight slides between rows.
 - Tooltip: appears after a short delay (about 300 ms) on hover and immediately on keyboard focus; after copying, its text changes to "Copied".
@@ -67,3 +67,12 @@ Give small interactions short names, so a brief can ask for one by name. Use one
 - Never use linear easing for UI transitions; it feels mechanical. Use ease-out or a spring.
 - Name the properties you transition (color, background, opacity, transform), never "transition all". Never animate width, height, top, left or large blurs; they stutter.
 - No looping pulse, shimmer or breathing glow on anything that is not live. At most one entrance on page load.
+
+## Transitions AI skips unless asked
+AI builders leave these out by default, so name them in the brief when you want one. Pick one or two that fit the product's signature moment, never the whole list.
+- Text morph: when a button label changes (Sign in, Signing in, Signed in), letters that stay slide to their new place and only new letters fade in. Keep the button width steady.
+- Arc path: when an item flies somewhere (into a cart, a folder, a collection), it travels along a gentle curve, the way thrown things move, not a straight line. Keep it under about 500ms and let the destination react (count bumps).
+- Squash and stretch: a moving knob or indicator stretches slightly along its path and settles round when it lands, so it feels like it has weight. Keep the stretch small.
+- Edge glow: during a long wait where the product is working for the user (an AI building a plan, a scan), a soft glow can drift around the screen edges, next to visible step-by-step progress. It is the one glow allowed to loop, because something live is happening, and it stops the moment the work is done.
+- Genie: something saved or minimized shrinks and warps into the place it went, so people see where to find it. Rarely, and only where that destination matters.
+- All of these need a reduced-motion version that just changes state.
