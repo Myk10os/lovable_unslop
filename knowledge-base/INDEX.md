@@ -67,6 +67,7 @@ Each category file holds rules learned from sources. Each rule notes its source 
 44. shiv.remastered reel: 11 microinteractions part 2, same design with and without motion (theme reveal, stepper fill, skeleton crossfade, hold to confirm, empty state rise) (Dec 2026)
 45. ofuqlabs reel: same website, basic vs premium (theme wipe, skeleton, live email validation, selection stacking, hold to share) (Dec 2026)
 46. shiv.remastered reel: 8 color rules on one dashboard (tinted neutrals, one temperature, background not borders, saturation budget, color the detail, repeat the accent, same meaning same color, colors that agree) (Dec 2026)
+47. motion_ui_interface reel: six UX laws side by side (closure peek, figure-ground backdrop, banner blindness, lookup-first forms, connected steppers, choice overload) (Oct 2026)
 
 ## Planned skill split (from sources 09 and our plan)
 - Always-on instructions: the core anti-slop rules and slop-signals list.

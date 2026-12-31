@@ -1,5 +1,8 @@
 # Changelog
 
+## 2026-12-31 (update 9)
+- Source 47: new "Perception laws in practice" section in design-principles.md (carousel peek, banner blindness, lookup-first forms, connected steps, curated choices); modal backdrop strength in components.md. Reference files only (unslop-audit, unslop-components, already pending).
+
 ## 2026-12-31 (update 8)
 - Source 46: new "Neutrals, saturation and meaning" section in color.md; surface step before outlines in layout.md; chart colors from one hue family in data-display.md; new audit flags; one line in INSTRUCTIONS.md. Re-import unslop-audit and unslop-direction, re-paste INSTRUCTIONS.md.
 

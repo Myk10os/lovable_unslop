@@ -30,6 +30,13 @@ These summarize widely known design principles in plain words. They are not quot
 - Bigger helps, but with diminishing returns. Make targets comfortably large (at least 44px) rather than oversized.
 - Keep destructive actions (delete, remove, cancel subscription) away from the actions people use most. Put them behind a menu or at the far end, styled quietly, and confirm or allow undo.
 
+## Perception laws in practice [47]
+- Closure: a horizontal carousel lets the next card peek in from the edge (roughly a third of a card, about 40 to 60px), so people see there is more to swipe. Cards that fit exactly look like the end of the row. [47]
+- Banner blindness: never style an important notice like an ad (bright box, stripes, shouting caps at the top). Put it in the flow as a normal row with an icon, plain text and one action button, near the content it concerns. [47]
+- Shrink the task: ask for the one value that can fill the rest (postcode or ZIP first with a lookup, company name with autocomplete, address autocomplete), and let people edit what was filled. Count keystrokes; fewer wins. [47]
+- Connectedness: steps of a flow are joined by a line so they read as one group with an order. Loose circles read as separate things. [44, 47]
+- Choice overload: show a short, curated set first (about 4 to 7), with search, filters or "show all" for the rest. Treat the number as a starting point to test. [47]
+
 ## Forgiveness and wayfinding [34]
 - Offer undo for everyday slips. Ask for confirmation only before destructive actions that can't be undone; confirming everything trains people to click through. [34]
 - Every screen answers: where am I, where can I go, what's here, and how do I get out. Never trap the user. [34]

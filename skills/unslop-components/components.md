@@ -41,7 +41,7 @@
 
 ## Floating layers: toolbars, sheets, modals
 - Floating toolbars and sheets can be translucent (background blur plus a semi-opaque fill) with content scrolling under them. Never put a light translucent layer on top of another one; text stops being readable.
-- Use a dimming backdrop only for a task that blocks the page (a modal). A side panel people use alongside the page gets no dimming.
+- Use a dimming backdrop only for a task that blocks the page (a modal). A side panel people use alongside the page gets no dimming. The modal backdrop is strong enough that the page behind clearly recedes (around 50 to 70% black on dark UI, a lighter scrim on light UI), so the dialog is the only thing in focus.
 - Where content scrolls under a sticky header, use a soft fade at the edge instead of a hard 1px border.
 - Text on translucent surfaces needs higher contrast and slightly heavier weight than on solid ones.
 - Scrolling inside a popup, menu, sheet, drawer or chat panel must never drag the page behind it when it hits the end (scroll chaining). Put `overscroll-behavior: contain` on the layer's scroll area. That only works on an element that actually scrolls, so a modal or sheet that covers the page also locks the page scroll while open (most dialog libraries do this already) and gives it back on close at the same position.
