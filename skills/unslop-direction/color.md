@@ -9,6 +9,8 @@
 - In Lovable (shadcn/Tailwind), map these roles onto the CSS variables in index.css (--background, --card, --muted, --primary, --border, --foreground, --muted-foreground) and extend with missing roles (e.g. --fill, --icon) instead of hardcoding colors in components.
 - Base surfaces: off-white or near-black, not sterile pure #FFF or #000. Cream is now an AI default, so choose it only when the brand calls for it, and then spend fewer of the other pile-up moves.
 - One accent color, reserved for the primary CTA, active states, and a few highlighted words. Everything else stays neutral.
+- The brand colour test: count the things on a screen that use the brand colour. Logo, headline, icon circles, tinted cards and a coloured panel all count. If it is more than a handful, turn the headings dark, the icons and boxes grey or white, and leave the colour on buttons and links only. People read a screen in a black, white and grey order first, so the first colour they meet is the action.
+- A brand with several logo colours still picks one of them for actions. The others go into the logo and, at most, one illustration or content moment, never onto cards, icons or section backgrounds.
 - Color only where it carries meaning the user needs (recognizing their own tools, status). On a restrained page, third-party brand icons may keep their colors while everything else stays neutral.
 - The primary CTA is the brightest, highest-contrast element on every screen (on dark UI that can be a white pill). Nothing else competes with it.
 - Take the brand palette from the product's own world (pool teal for swim gear, soil and leaf tones for a garden brand) so photos and UI feel like one thing. Sample it from the hero photography.

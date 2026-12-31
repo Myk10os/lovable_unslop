@@ -60,6 +60,7 @@ Each category file holds rules learned from sources. Each rule notes its source 
 37. zentiogrid reel: tight optical tracking on giant headlines (-0.04em) (Dec 2026)
 38. charles.unemployed reel: 10 high-craft transitions AI won't do unless you ask (edge glow, arc paths, squash and stretch, text morph, stagger, genie, icon swap, odometer, icon to search, checkmark) (Dec 2026)
 39. zentiogrid reel: scroll chaining, popups that drag the page behind them, fixed with overscroll-behavior: contain (Dec 2026)
+40. alfiewoelfe reel: Apple keeps colour to about 3% of the screen, only on actions; count the things in your brand colour (Dec 2026)
 
 ## Planned skill split (from sources 09 and our plan)
 - Always-on instructions: the core anti-slop rules and slop-signals list.

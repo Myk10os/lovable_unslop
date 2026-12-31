@@ -1,5 +1,8 @@
 # Changelog
 
+## 2026-12-31 (update 2)
+- Source 40: brand colour test and multi-colour logo rule in color.md (merged with the source 15 accent rule), new quick flag in unslop-audit. Re-import unslop-audit and unslop-direction.
+
 ## 2026-12-31
 - Source 39: scroll chaining rule for popups, menus, sheets and modals (overscroll-behavior: contain plus page scroll lock for full-screen layers) in components.md, unslop-components and INSTRUCTIONS.md. Re-import unslop-components and re-paste INSTRUCTIONS.md.
 
