@@ -1,5 +1,8 @@
 # Changelog
 
+## 2026-12-31 (update 4)
+- Source 42: new price list and number column section in data-display.md (merged with the source 01 currency rule and the source 04 tabular figures rule), one line in INSTRUCTIONS.md, one line in unslop-components. Re-import unslop-components and re-paste INSTRUCTIONS.md.
+
 ## 2026-12-31 (update 3)
 - Source 41: a two-label button vocabulary across a site (copy.md, unslop-copy). Narrows the source 16 rule and the "Learn more" ban: repeated browse links under a product name may use one short label if the accessible name includes the product. Re-import unslop-copy.
 

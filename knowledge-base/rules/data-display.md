@@ -1,5 +1,12 @@
 # Data display
-- In amounts, render the currency symbol in muted gray so the number reads first. [01]
+- In amounts, render the currency symbol in muted gray so the number reads first. A column of amounts in one currency states it once, in the header or column label, instead of on every row. [01, 42]
+## Price lists, invoices and number columns [42]
+- Right-align every number in a column so the units, tens and hundreds line up and people can compare or add them at a glance. Never centre prices. [42]
+- Give every row the same number of decimals (8.00, 24.50, 110.00), or none at all when everything is whole. [42]
+- Use tabular figures (font-variant-numeric: tabular-nums) for every column of numbers, not only live ones, because narrow 1s otherwise pull digits out of line. [04, 42]
+- Keep each price close to its name: cap the width of a price list, or tint alternate rows or the hovered row, so the eye cannot slip to the wrong line. [42]
+- Break a long list into a few short groups with small labels (quick fixes, services, extras) instead of one long run. [42]
+- The total sits under a rule and is clearly bigger and bolder than the lines above it, about one and a half times their size. [42]
 - Every KPI number needs context: a delta and what it's compared to ("↑ 8.9% vs September"). A number alone means nothing. [06]
 - Funnels: show step number, step name, value and conversion percent for each step. [06]
 ## Turning a flat data screen into a working screen [33]
