@@ -1,5 +1,8 @@
 # Changelog
 
+## 2026-12-31
+- Source 39: scroll chaining rule for popups, menus, sheets and modals (overscroll-behavior: contain plus page scroll lock for full-screen layers) in components.md, unslop-components and INSTRUCTIONS.md. Re-import unslop-components and re-paste INSTRUCTIONS.md.
+
 ## 2026-12-30
 - Source 38: new section "Transitions AI skips unless asked" (text morph, arc path, squash and stretch, edge glow, genie) in states-motion.md, and source 38 tags merged into the odometer, checkmark, stagger, search and icon swap rules. Edge glow is the one looping glow allowed, only while the product is actively working (fits the source 35 no-looping-glow rule). One line added to unslop-motion. Re-import unslop-motion.
 

@@ -44,4 +44,5 @@
 - Use a dimming backdrop only for a task that blocks the page (a modal). A side panel people use alongside the page gets no dimming. [34]
 - Where content scrolls under a sticky header, use a soft fade at the edge instead of a hard 1px border. [34]
 - Text on translucent surfaces needs higher contrast and slightly heavier weight than on solid ones. [34]
+- Scrolling inside a popup, menu, sheet, drawer or chat panel must never drag the page behind it when it hits the end (scroll chaining). Put `overscroll-behavior: contain` on the layer's scroll area. That only works on an element that actually scrolls, so a modal or sheet that covers the page also locks the page scroll while open (most dialog libraries do this already) and gives it back on close at the same position. [39]
 - Nested corners: an inner radius equals the outer radius minus the padding between them (never below 4px). Rough sizes: controls 8 to 10px, cards 12 to 16px, panels 14 to 20px. Not everything is a pill. [35]

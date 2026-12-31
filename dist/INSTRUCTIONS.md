@@ -50,6 +50,7 @@ Every screen must look designed by a senior product designer, not generated. Whe
 - Never linear easing. Anything draggable uses springs with no bounce and can be grabbed mid-animation.
 - Card hover is a small lift (scale about 1.01) with ease-out over about 300ms, the same on every card. Never scale big cards 1.05.
 - Menus and popovers grow from the control that opened them, not from the screen center.
+- Scrolling inside a menu, sheet or modal never drags the page behind it: overscroll-behavior: contain on its scroll area, and lock the page scroll while a modal is open.
 - Loading uses skeletons shaped like the real layout, not spinners.
 - One signature interaction per site, done well. Don't fade every section in on scroll.
 - Always respect prefers-reduced-motion.
