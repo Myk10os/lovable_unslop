@@ -32,6 +32,7 @@ Motion is feedback, not decoration. Every animation answers "did that work?" or 
 
 - Menus, popovers and sheets grow from the control that opened them (transform-origin at the trigger).
 - Card to detail: the card image morphs into the detail hero (View Transitions API or Framer Motion layoutId). Back reverses it and keeps the list's scroll position.
+- Page changes never hard-cut: use the View Transitions API (a crossfade by default, a shared element where one thing carries over), no extra library. With reduced motion, every page transition becomes a plain fade.
 
 ## Restraint
 

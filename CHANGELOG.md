@@ -1,5 +1,8 @@
 # Changelog
 
+## 2026-12-31 (update 10)
+- Source 48: View Transitions API rules (crossfade, shared element names, staggered arrival, reduced-motion fade) in states-motion.md; one line in unslop-motion. Re-import unslop-motion.
+
 ## 2026-12-31 (update 9)
 - Source 47: new "Perception laws in practice" section in design-principles.md (carousel peek, banner blindness, lookup-first forms, connected steps, curated choices); modal backdrop strength in components.md. Reference files only (unslop-audit, unslop-components, already pending).
 

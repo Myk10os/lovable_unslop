@@ -5,6 +5,10 @@
 - Back reverses the same path: the hero shrinks back into the card it came from, and the list keeps its scroll position. [03]
 - Menus, popovers and sheets grow from the control that opened them (transform-origin at the trigger), never from screen center. [03, 08]
 - Always provide a reduced-motion fallback (short crossfade). [03]
+- Use the browser's View Transitions API for page changes instead of adding an animation library. For a single-page app call document.startViewTransition() around the route change; for a multi-page site, @view-transition { navigation: auto; } in CSS gives a crossfade on every navigation. Never hard-cut between pages. [48]
+- Shared element: give the element the same view-transition-name on both pages (the album art in the list and on the detail page) and the browser moves it between them. Names must be unique on each page. [03, 48]
+- A new page can stagger its main items in (cards one after another, about 40 to 60ms apart, capped), so the page arrives instead of appearing at once. [08, 48]
+- With reduced motion on, replace every slide, scale and shared-element move with a plain short fade (in CSS, @media (prefers-reduced-motion: reduce) on the ::view-transition pseudo-elements). [03, 48]
 ## Value changes
 - Animate changing numbers (vertical roll with a little motion blur) instead of swapping instantly. Roll only the digits that changed. Works on slider readouts too (an odometer). [04, 08, 38]
 - Give stepped controls per-step feedback: a subtle tick sound or haptic (navigator.vibrate on mobile) per step. [04]
