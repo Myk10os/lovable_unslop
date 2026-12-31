@@ -1,5 +1,8 @@
 # Changelog
 
+## 2026-12-31 (update 6)
+- Source 44: new section "State changes that should move, not cut" in states-motion.md (theme reveal, stepper fill, skeleton crossfade, row removal, empty state rise, hold to confirm, anchored toolbar, stacked selection, particle limits). One line in unslop-motion. Re-import unslop-motion.
+
 ## 2026-12-31 (update 5)
 - Source 43: nested corner rule in components.md now counts the border and replaces the fixed 4px floor (source 35) with half the outer radius, plus a zone where the inner element keeps its own radius. One clause in INSTRUCTIONS.md, one line in unslop-components. Re-import unslop-components and re-paste INSTRUCTIONS.md.
 

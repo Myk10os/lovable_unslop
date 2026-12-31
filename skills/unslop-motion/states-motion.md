@@ -76,3 +76,15 @@ AI builders leave these out by default, so name them in the brief when you want 
 - Edge glow: during a long wait where the product is working for the user (an AI building a plan, a scan), a soft glow can drift around the screen edges, next to visible step-by-step progress. It is the one glow allowed to loop, because something live is happening, and it stops the moment the work is done.
 - Genie: something saved or minimized shrinks and warps into the place it went, so people see where to find it. Rarely, and only where that destination matters.
 - All of these need a reduced-motion version that just changes state.
+
+## State changes that should move, not cut
+Same design, same features; these are the motion details that stop a product feeling cheap. Every one needs a reduced-motion version that simply changes state.
+- Theme switch: the new theme spreads out from the toggle that was pressed instead of the whole page flipping at once. Keep it under about 500ms.
+- Stepper progress: when a step completes, the connector line fills toward the next step (about 220ms) before that step lights up, so progress reads as one continuous path.
+- Skeleton to content: crossfade placeholders into the real content inside exactly the same boxes, so nothing shifts or jumps when data arrives.
+- Removing a row (swipe, delete, archive): the row leaves first, then the rows below slide up to close the gap. Never let the list jump.
+- A list going empty: the last item collapses (about 200ms), then the empty state rises into place (about 220ms), so the empty message feels like the result of the action, not a page reload.
+- Hold to confirm for rare, destructive actions that cannot be undone: the button fills over about 1 to 1.5 seconds with the remaining time shown, and letting go early cancels. Keep a keyboard and screen reader path (a normal confirm step). Anything that can be undone should just happen, with Undo.
+- Toolbars for selected text appear right above the selection, anchored to its bounds, and leave when the selection ends.
+- Dragging several selected items: they gather into one stack under the pointer with a count, instead of one item moving and a label saying "3 files".
+- A small particle burst when a task is completed is decoration: short (under about 400ms), only on meaningful completions, and never on routine clicks.
