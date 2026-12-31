@@ -30,7 +30,8 @@ Write like a clear person explaining the product to a friend. Every line should 
 
 - "Build faster. Ship smarter.", "Everything you need to...", "Elevate your...", "The future of X is here", "Supercharge your...", "Unlock...", "Seamless", "Effortless", "Quiet", "Real" as filler.
 - Two-word slogan sentences ("One gateway. Every agent.").
-- "Submit", "Get started", "Learn more", "Buy now" as button labels when a specific label is possible.
+- "Submit", "Get started", "Learn more", "Buy now" as button labels when a specific label is possible. The exception is a site-wide pair for browse links ("Learn more" for people still looking, one buy or book action for people ready), placed right under the thing's name, with that name in the accessible label.
+- More than two or three different CTA labels or button styles across a site. Pick a small set and reuse it everywhere.
 - "Enter your email" style placeholders. Show an example instead.
 
 ## Reference file

@@ -1,5 +1,8 @@
 # Changelog
 
+## 2026-12-31 (update 3)
+- Source 41: a two-label button vocabulary across a site (copy.md, unslop-copy). Narrows the source 16 rule and the "Learn more" ban: repeated browse links under a product name may use one short label if the accessible name includes the product. Re-import unslop-copy.
+
 ## 2026-12-31 (update 2)
 - Source 40: brand colour test and multi-colour logo rule in color.md (merged with the source 15 accent rule), new quick flag in unslop-audit. Re-import unslop-audit and unslop-direction.
 

@@ -20,6 +20,8 @@
 - Dismiss links are quiet and honest: "Not now" in muted text, not a bold "Close" competing with the CTA. [01, 16]
 - Avoid two-word slogan sentences ("One gateway. Every agent.") and AI-favourite words ("quiet", "real"). Write a normal sentence. [19]
 - Never invent stats. Use a real number with its source, or a [YOUR NUMBER] placeholder. [18, 19]
+- Keep a tiny button vocabulary across the whole site: one label for people still looking and one for people ready to act, both in the same button style, used the same way on every page. A visitor who learns them once never has to read a button again. A site with nine different labels in nine colours ("Discover our solutions", "Get in touch today!", "Click here") asks people to decode every one. [41]
+- One-off actions (a form, an offer, a quote request) still get a label that says what happens. A short repeated label like "Learn more" is fine only for browse links that sit directly under the name of the thing they open, and its accessible name must include that thing (aria-label "Learn more about iPhone 17"), or screen reader users hear a list of identical links. This narrows the source 16 rule; it does not replace it. [16, 41]
 - A CTA can name the benefit instead of the action when the benefit is the reason to click ("Go fog-free", "Get your weekends back"), as long as it is clear what happens next. [27]
 - No greeting headlines ("Welcome back, Sam!"). The title names the page or the period ("October 2026"). [35]
 - Labels, buttons, headlines and captions end without a period. Only multi-sentence paragraphs keep them. [35]
