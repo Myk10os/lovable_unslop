@@ -34,7 +34,8 @@ These summarize widely known design principles in plain words. They are not quot
 - Offer undo for everyday slips. Ask for confirmation only before destructive actions that can't be undone; confirming everything trains people to click through. [34]
 - Every screen answers: where am I, where can I go, what's here, and how do I get out. Never trap the user. [34]
 - Name navigation items for what they contain ("Contracts", "Reports"), not vague umbrellas ("Home", "Hub"). [34]
-- Feedback comes in four kinds: status, completion, warning and error. Validate inline as people type, not only on submit. [34]
+- Feedback comes in four kinds: status, completion, warning and error. Validate inline as people type, not only on submit. [34, 45]
+- Live validation details: wait until the person pauses or leaves the field before showing an error (never flag a half-typed email); show a small checking state in the field when the check needs the server; confirm a valid value with a quiet check. If the next button stays inactive until the input is valid, say what is still missing next to it, so nobody stares at a dead button. [45]
 
 ## Quiet chrome, rich moments [35]
 - Slop spreads color and effects over the chrome: backgrounds, buttons, borders, labels. Keep the chrome quiet (tinted neutrals and one accent) and put the richness into one or two content moments, like a product render, a chart drawn with care or an image from the product's world. [35]

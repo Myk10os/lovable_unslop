@@ -35,6 +35,7 @@ These summarize widely known design principles in plain words. They are not quot
 - Every screen answers: where am I, where can I go, what's here, and how do I get out. Never trap the user.
 - Name navigation items for what they contain ("Contracts", "Reports"), not vague umbrellas ("Home", "Hub").
 - Feedback comes in four kinds: status, completion, warning and error. Validate inline as people type, not only on submit.
+- Live validation details: wait until the person pauses or leaves the field before showing an error (never flag a half-typed email); show a small checking state in the field when the check needs the server; confirm a valid value with a quiet check. If the next button stays inactive until the input is valid, say what is still missing next to it, so nobody stares at a dead button.
 
 ## Quiet chrome, rich moments
 - Slop spreads color and effects over the chrome: backgrounds, buttons, borders, labels. Keep the chrome quiet (tinted neutrals and one accent) and put the richness into one or two content moments, like a product render, a chart drawn with care or an image from the product's world.

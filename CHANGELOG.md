@@ -1,5 +1,8 @@
 # Changelog
 
+## 2026-12-31 (update 7)
+- Source 45: live validation details (wait for a pause, checking state, say why the next button is inactive) in design-principles.md; hold to confirm now also covers sending to others; source 45 tags on the theme, skeleton and stacking rules. Reference files only (unslop-audit, unslop-motion, already pending).
+
 ## 2026-12-31 (update 6)
 - Source 44: new section "State changes that should move, not cut" in states-motion.md (theme reveal, stepper fill, skeleton crossfade, row removal, empty state rise, hold to confirm, anchored toolbar, stacked selection, particle limits). One line in unslop-motion. Re-import unslop-motion.
 

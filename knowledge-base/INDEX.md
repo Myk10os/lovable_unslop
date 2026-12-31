@@ -65,6 +65,7 @@ Each category file holds rules learned from sources. Each rule notes its source 
 42. nuvanta.ai reel: stop centring prices; right-align, same decimals, tabular figures, currency once, short groups, bigger total (Dec 2026)
 43. shahfahid.dev reel: concentric border radius; inner = outer minus border minus padding, half-radius floor, own radius when far apart (Dec 2026)
 44. shiv.remastered reel: 11 microinteractions part 2, same design with and without motion (theme reveal, stepper fill, skeleton crossfade, hold to confirm, empty state rise) (Dec 2026)
+45. ofuqlabs reel: same website, basic vs premium (theme wipe, skeleton, live email validation, selection stacking, hold to share) (Dec 2026)
 
 ## Planned skill split (from sources 09 and our plan)
 - Always-on instructions: the core anti-slop rules and slop-signals list.
