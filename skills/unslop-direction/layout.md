@@ -8,6 +8,7 @@
 ## Containers
 - Don't box everything. If an item already has a visual container (a photo tile, an image), don't wrap it in another card. Put text straight on the page background under it.
 - Use spacing, not borders or backgrounds, to group: the gutter between items must be clearly larger than the gap inside an item (image to text).
+- When a group does need a container, use a surface step (a white card on a slightly tinted page) rather than an outlined box with lines between every row. Outlines and dividers are the last resort.
 - Add a card background only when it does a job: separating content from a busy background, or marking a clickable unit that has no image.
 ## Proportion from type
 - Derive sizes and gaps from the type's own units. In a logo lockup, size the symbol to a whole multiple of the wordmark's height and use the wordmark's height or letter thickness as the gap between symbol and text.

@@ -1,5 +1,8 @@
 # Changelog
 
+## 2026-12-31 (update 8)
+- Source 46: new "Neutrals, saturation and meaning" section in color.md; surface step before outlines in layout.md; chart colors from one hue family in data-display.md; new audit flags; one line in INSTRUCTIONS.md. Re-import unslop-audit and unslop-direction, re-paste INSTRUCTIONS.md.
+
 ## 2026-12-31 (update 7)
 - Source 45: live validation details (wait for a pause, checking state, say why the next button is inactive) in design-principles.md; hold to confirm now also covers sending to others; source 45 tags on the theme, skeleton and stacking rules. Reference files only (unslop-audit, unslop-motion, already pending).
 

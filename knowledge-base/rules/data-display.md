@@ -18,5 +18,5 @@
 - Add what the person needs to act without leaving the screen: where it is now (a live map), who to contact (name plus call and message buttons), what is attached (items with small images and count chips). [33]
 - Use the accent only for "current" or "needs attention" (the active tab, the selected row, the section over its limit), so it always means the same thing. [33]
 - One main chart is clearly the biggest thing on the screen. Other data views are smaller and a different kind (a ranked list with thin bars, a short table), never a second chart of the same size. [35]
-- One accent per chart, on the thing that matters (the current month, the tracked line). Everything else in neutral steps. Several hues only when series must be told apart. [35]
+- One accent per chart, on the thing that matters (the current month, the tracked line). Everything else in neutral steps or tints of one hue family, so the colors agree; never a rainbow. Several distinct hues only when series must be told apart. [35, 46]
 - Pick the chart for the data: a trend is a line, a comparison is bars, a share is one stacked bar or a list with bars, a single goal is a progress bar. [35]

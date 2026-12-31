@@ -12,6 +12,7 @@ Every screen must look designed by a senior product designer, not generated. Whe
 ## Color and tokens
 - Every color comes from a semantic CSS variable in index.css (--background, --card, --muted, --primary, --border, --foreground, --muted-foreground; add --fill and --icon if needed). Never hardcode hex values or raw palette classes (bg-blue-500, text-gray-400) in components.
 - One accent color. Use it only for the primary CTA, active states and at most 1 to 3 key words in a headline. Everything else stays neutral.
+- Neutrals are tinted slightly toward the brand hue and all one temperature. Each status color has one meaning only, and alerts color the icon, not the whole box.
 - Color must carry meaning (status, money in or out, the user's own tools). Never decorate with it.
 - Page backgrounds: off-white or near-black, not pure #FFF or #000. Do not default to cream.
 - Shadows under colored elements are tinted with that element's color, never plain gray or black.

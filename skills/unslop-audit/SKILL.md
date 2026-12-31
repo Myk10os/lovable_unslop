@@ -20,7 +20,7 @@ Heavy slop: full redesign. Mostly designed: polish only what the audit found and
 
 ## Slop checks
 
-- **Quick flags.** Body text under 16px, three or more corner radii on one page, linear easing on transitions, a light translucent layer stacked on another, more than a handful of elements in the brand colour (it belongs on buttons and links).
+- **Quick flags.** Body text under 16px, three or more corner radii on one page, linear easing on transitions, a light translucent layer stacked on another, more than a handful of elements in the brand colour (it belongs on buttons and links), pure grey or mixed warm and cool neutrals, solid colored alert banners, one color meaning two things (red for both delete and "new").
 5. **Pile-up count.** Count how many of these appear: arrows on every button, dots between words, a label above every section, cream background, one italic serif word in the headline, sparkle icons, everything in cards, numbered 01/02/03 sections where order doesn't matter, pulsing green dots, blurry glows behind the hero, Instrument Serif, colored left borders, three icon cards in a row, pills above the headline, made-up stats, two-word sentences, every section fading in on scroll, dithered images. More than 2 means fix the extras.
 6. **Hard fails.** Fix any of these on sight: purple-to-pink gradients, gradient text, generic 3D blobs, icon-in-a-colored-square feature grids, emoji in headings or buttons, hardcoded hex or raw palette classes in components, several solid buttons competing on one screen, centered text in cards, the same icon on every row, colors with no meaning, color-only status.
 7. **Copy.** Could the headline sit on any other product's site? Do buttons say what happens? Is any stat invented?

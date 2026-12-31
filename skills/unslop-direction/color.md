@@ -16,3 +16,10 @@
 - Take the brand palette from the product's own world (pool teal for swim gear, soil and leaf tones for a garden brand) so photos and UI feel like one thing. Sample it from the hero photography.
 - In apps and dashboards, backgrounds, surfaces, borders and text stay neutral; people look at them for hours. The color lives in the accent, the charts and the content moments. Landing pages can tint surfaces more.
 - On dark themes, show depth with surface steps and hairline borders, not shadows.
+## Neutrals, saturation and meaning
+- Tint the neutrals: build the greys with a small amount of the brand hue (a blue product gets slightly blue greys) instead of pure grey, so surfaces and text feel part of the same palette.
+- One temperature: all neutrals on a screen are either warm or cool. A warm beige card on a cool grey page looks dirty.
+- Saturation is a budget. Full-strength color goes to the one or two things that matter on a screen (the primary action, a critical alert icon). Secondary buttons, tags and badges use pale tints or neutrals. Nine saturated buttons means none of them stands out.
+- Color the detail, not the box: an error or warning gets a colored icon or a thin colored mark on a neutral card, not a solid red or yellow banner. Destructive buttons in lists are pale red with red text; save the solid red button for the confirm step.
+- Repeat the accent across its allowed spots (primary button, active nav item, selected tab, the tracked line in a chart). Seen once it looks random; seen in the same role everywhere it reads as a system. Repetition does not mean more spots.
+- Same meaning, same color, everywhere: if red means danger, it never also means "new", "hot" or "sale". Pick one color per meaning (danger, success, warning, info, new) and never reuse it for decoration.
