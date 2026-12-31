@@ -63,6 +63,7 @@ Each category file holds rules learned from sources. Each rule notes its source 
 40. alfiewoelfe reel: Apple keeps colour to about 3% of the screen, only on actions; count the things in your brand colour (Dec 2026)
 41. metic.studio reel: 55 of Apple's 59 blue buttons say "Learn more" or "Buy"; pick two labels, not nine (Dec 2026)
 42. nuvanta.ai reel: stop centring prices; right-align, same decimals, tabular figures, currency once, short groups, bigger total (Dec 2026)
+43. shahfahid.dev reel: concentric border radius; inner = outer minus border minus padding, half-radius floor, own radius when far apart (Dec 2026)
 
 ## Planned skill split (from sources 09 and our plan)
 - Always-on instructions: the core anti-slop rules and slop-signals list.

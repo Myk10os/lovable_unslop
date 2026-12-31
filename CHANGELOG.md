@@ -1,5 +1,8 @@
 # Changelog
 
+## 2026-12-31 (update 5)
+- Source 43: nested corner rule in components.md now counts the border and replaces the fixed 4px floor (source 35) with half the outer radius, plus a zone where the inner element keeps its own radius. One clause in INSTRUCTIONS.md, one line in unslop-components. Re-import unslop-components and re-paste INSTRUCTIONS.md.
+
 ## 2026-12-31 (update 4)
 - Source 42: new price list and number column section in data-display.md (merged with the source 01 currency rule and the source 04 tabular figures rule), one line in INSTRUCTIONS.md, one line in unslop-components. Re-import unslop-components and re-paste INSTRUCTIONS.md.
 
