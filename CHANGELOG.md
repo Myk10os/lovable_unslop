@@ -1,5 +1,8 @@
 # Changelog
 
+## 2027-01-01 (update 3)
+- Source 52: four pricing rules in patterns.md (pricing in the product's concept, one treatment for the recommended plan, animate only the digits on the billing toggle, name the pattern when prompting); getlayers.ai added to references.md. Re-import unslop-direction.
+
 ## 2027-01-01 (update 2)
 - Source 51: new "The ten states to design before shipping" section in states-motion.md (offline, slow network, no results, permission denied, session expired are new; success after a big action now shows facts and next step). unslop-motion and INSTRUCTIONS.md updated. Re-import unslop-motion and re-paste INSTRUCTIONS.md.
 

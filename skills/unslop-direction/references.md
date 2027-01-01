@@ -5,6 +5,7 @@ Before designing a page, look at 3 to 5 real examples of the same page type and 
 - minimal.gallery: restraint; has SaaS, AI, pricing, startup tags.
 - darkmodedesign.com: dark UI references.
 - onepagelove.com: full sites plus a Sections library (social proof, lead capture, testimonials, FAQ, pricing tables) and an MCP server for AI agents.
+- getlayers.ai: a library of named sections (for example several pricing styles), each with a name you can use in a prompt. Borrow the idea, then restyle it with your own brand kit.
 - lapa.ninja: 7,500+ landing pages by page and section type, a Headlines library, and an MCP server.
 - httpster.net: bold, editorial, concept-driven sites.
 - bestwebsite.gallery: award-level picks plus a Links feed of tools.

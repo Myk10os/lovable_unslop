@@ -23,6 +23,10 @@
 - A value-first interactive tool (assessment, calculator) whose result attaches to the lead form.
 - Feature grid: small uppercase eyebrow, title, one sentence, three tag chips. No icon-in-a-colored-square.
 - Pricing: frame plans by who does the work ("We do it for you" vs "Your team does it") or show one fixed starting price; first-person CTA ("I want Servei").
+- Pricing that fits the product: draw the plans in the product's own concept instead of three identical cards. A booking business can show plans as tickets in a coverflow; a software tool can show the comparison as a table inside an app window; a shop builder can name plans like seed packets with a picture each. Keep the essentials plain and readable: plan name, price, billing period, what is included, one button per plan. [42, 52]
+- In pricing, give the recommended plan one distinct treatment only (inverted colors, a soft glow on its header, or a raised card), never several at once. A plan that is not available yet can stay visible but greyed out, with a waitlist button. [52]
+- When the monthly or yearly toggle changes prices, animate only the digits (a quick blur or roll to the new number) and keep the cards still. Show the saving on the toggle itself. [46, 52]
+- Name the pattern when asking an AI for a section ("ticket coverflow pricing", "comparison table inside a retro app window"). A precise name gets a specific build; "make it unique" gets the default. [52]
 - Nav buttons in three levels: text link (Sign in), outline (Book a demo), solid (Try for free).
 - Proof can come before the pitch: a quiet logo wall at the very top, above the hero headline. Render every customer logo in one neutral grey at the same optical size. [18]
 - Keep the primary CTA reachable: fixed in the header on every screen. [18]
