@@ -25,7 +25,8 @@ Motion is feedback, not decoration. Every animation answers "did that work?" or 
 - Loading: skeletons shaped like the real layout. No spinners for page loads.
 - Empty: one plain sentence and the one action that fills it.
 - Error: shake the field once, then show a short inline message. Never shake without a message.
-- Success: a checkmark that draws itself (SVG stroke-dashoffset to 0) plus one word.
+- Success: for small actions, a checkmark that draws itself (SVG stroke-dashoffset to 0) plus one word. After a big action (order, booking, submission), a confirmation with the key facts and the next step as the main button.
+- Also design the failure states: offline (keep cached content, say so), slow network (real progress, a lighter option), no search results (fix the typo, suggest searches), permission denied (why, link to settings, a way without it), session expired (save their work, return them to the same place). Full list in states-motion.md.
 - Optimistic updates for likes, toggles and adds, with rollback and a message only on failure.
 
 ## Navigation motion

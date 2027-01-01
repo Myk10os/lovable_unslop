@@ -1,5 +1,8 @@
 # Changelog
 
+## 2027-01-01 (update 2)
+- Source 51: new "The ten states to design before shipping" section in states-motion.md (offline, slow network, no results, permission denied, session expired are new; success after a big action now shows facts and next step). unslop-motion and INSTRUCTIONS.md updated. Re-import unslop-motion and re-paste INSTRUCTIONS.md.
+
 ## 2027-01-01
 - Source 50: new "Options first, then pick" section in verification.md; the source 31 "no variants" rule now says it is about what ships, so a throwaway options page the person asked for is allowed. New rule to flag a request that works against the goal. unslop-verify updated. Re-import unslop-verify.
 

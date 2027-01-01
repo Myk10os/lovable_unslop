@@ -67,7 +67,7 @@ Every screen must look designed by a senior product designer, not generated. Whe
 - Build the least that solves it. No extra sections, features or variants nobody asked for.
 
 ## Done means tested
-- Before building a feature, write its "Done when" checks. Always include: fits a 375px phone with the main button visible, empty and error data show a next step (never blank, NaN or undefined), and it works with the keyboard alone.
+- Before building a feature, write its "Done when" checks. Always include: fits a 375px phone with the main button visible, empty and error data show a next step (never blank, NaN or undefined), and it works with the keyboard alone. Also design offline, slow, no results, permission denied and session expired where they apply.
 - Never say "done", "works" or "fixed" without opening the result and checking those cases. Say what you could not test. Use /unslop-verify.
 
 ## Cut before you finish

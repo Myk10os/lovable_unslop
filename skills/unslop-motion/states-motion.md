@@ -92,3 +92,16 @@ Same design, same features; these are the motion details that stop a product fee
 - Toolbars for selected text appear right above the selection, anchored to its bounds, and leave when the selection ends.
 - Dragging several selected items: they gather into one stack under the pointer with a count, instead of one item moving and a label saying "3 files".
 - A small particle burst when a task is completed is decoration: short (under about 400ms), only on meaningful completions, and never on routine clicks.
+
+## The ten states to design before shipping
+Every feature needs more than its happy path. Design each of these before calling a screen finished, and add the ones that apply to the "Done when" checks.
+- Empty: say why it is empty in one plain sentence, then give one action that fills it.
+- Loading: skeletons in the shape of the real layout, with anything already known (header, filters, greeting) rendered for real.
+- Error: say what went wrong, whose fault it is, and what to do now. Reassure about money or data when that is the worry ("You have not been charged"). Give the fix as the primary button and another route as the secondary.
+- Offline: keep the last loaded content on screen, say plainly that it is from the last visit, and show reconnecting as a small status, not a blocking screen. Disable only the actions that truly need the network.
+- Slow network: after a couple of seconds, show real progress (counts or percent, never a fake bar) and offer a lighter path such as fewer images or a simpler view.
+- No search results: repeat what they searched, offer the corrected spelling as a one-tap search, and show a few popular or related searches. Never a blank list.
+- Permission denied: explain in one line why the permission is needed and what is not collected, link to settings, and offer a way to finish without it (upload a photo instead of using the camera).
+- Session expired: save what they were doing (cart, draft, form values) before signing them out, say that it is saved, and bring them back to the same place after signing in.
+- Form validation: mark each field as it becomes valid or invalid, put the message under the field in plain words, and keep it after the person leaves the field. Avoid a silently disabled submit button: keep it active and jump to the first problem on tap, or if it must be disabled, say what is missing next to it.
+- Success after a big action (order, booking, submission): confirm what happened, show the key facts (number, amount, date, where), and give the next step as the primary action. Small actions keep the quick tick plus one word.

@@ -71,6 +71,7 @@ Each category file holds rules learned from sources. Each rule notes its source 
 48. shiv.remastered reel: page transitions with the View Transitions API, no library (crossfade, shared element, stagger, reduced motion fade) (Dec 2026)
 49. jesserurka reel: Apple's guidelines and WWDC talks turned into Claude skills (look and apps, motion and web); repos inferred (Oct 2026)
 50. aiwithrone post: Meaghan Choi's Claude Code design workflow (five options side by side, human picks, review the result, AI has no taste) (Dec 2026)
+51. strategyfox reel: ten states to design before shipping (empty, loading, error, offline, slow network, no results, permission denied, session expired, form validation, success) (Oct 2026)
 
 ## Planned skill split (from sources 09 and our plan)
 - Always-on instructions: the core anti-slop rules and slop-signals list.
