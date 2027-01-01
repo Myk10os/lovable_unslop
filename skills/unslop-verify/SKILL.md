@@ -11,7 +11,9 @@ Done means tested, not written. Never report a feature as done, working or fixed
 
 - If the request can be read two ways, or the page, section or content is unclear, ask or state the reading you took.
 - Change only what was asked. When fixing one section, every other section stays exactly as it was. Mention other problems instead of fixing them.
-- Build the least that solves it: no extra sections, features or variants.
+- Build the least that solves it: no extra sections, features or variants in what ships.
+- If the request seems to work against the goal, say so in one line before building.
+- When the look of something new is still open, first make three to five different options side by side on one throwaway page, recommend one with a reason, build only the one the person picks, and delete the rest.
 
 ## Before building
 
@@ -28,7 +30,8 @@ Done means tested, not written. Never report a feature as done, working or fixed
 5. Look at the real result. Open the preview or take screenshots at 375px and desktop width, click through every step, and tab through the controls. Try each empty and error case.
 6. Report every check as PASS or FAIL with where it fails (width, step, input).
 7. Fix the fails, then test those checks again.
-8. Finish with an honest summary: what passed, what was fixed, and anything you could not test in a browser.
+8. Review the result as a designer would: who is it for, what is it trying to say, does it match the design system, has the copy been read through.
+9. Finish with an honest summary: what passed, what was fixed, and anything you could not test in a browser.
 
 ## Reference file
 

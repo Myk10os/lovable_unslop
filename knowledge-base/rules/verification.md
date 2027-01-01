@@ -15,8 +15,16 @@ An AI builder will say "done" without checking. Done means the result was looked
 ## How to work on a change [31]
 Adapted for design work from a widely used CLAUDE.md that sets four working rules for AI coding tools.
 - Ask before assuming. If a request can be read two ways, show both and ask, or state which reading you took. If something is unclear (which page, which section, what content), ask before building. [31]
-- Do the least that solves it. No extra sections, features, settings or variants nobody asked for. If a simpler design does the job, say so. [31]
+- Do the least that solves it. No extra sections, features, settings or variants nobody asked for. If a simpler design does the job, say so. This is about what ships: a throwaway options page the person asked for (see below) is allowed, and only the picked option gets built. [31, 50]
+- If the request itself seems to work against the goal (it hides the main action, adds a step, repeats a message), say so in one line before building it. AI tools tend to build what they are told without questioning it. [50]
 - Change only what was asked. Asked to fix one section, leave the rest of the page exactly as it is: same layout, colors, fonts, copy and spacing. Don't "tidy up" neighbouring sections. If you notice another problem, mention it and wait. [31]
 - Every changed line should trace back to the request. Remove only what your own change made unused. [31]
 - Turn the request into checks before building ("Done when"), give a short plan with a check after each step, and test against the checks before saying done. [25, 31]
 
+
+## Options first, then pick [50]
+- When the look or layout of something new is still open (a new feature, a hero, an empty state, a pricing block), build three to five real alternatives side by side on one throwaway page or route. Each one should try a different idea (layout, concept, interaction), not the same layout in another color.
+- Label them plainly (A, B, C), recommend one with a one-line reason, and let the person choose. The AI supplies options and reasons; the person makes the taste call.
+- Build only the chosen option into the real page, then delete the options page so the variants never ship.
+- Skip this for small or clear changes. It is worth the extra work only when the direction is genuinely open.
+- Review the finished result, not the build chat: look at the preview or screenshots and ask who it is for, what it is trying to say, whether it matches the design system, and whether the copy has been read through. [50]

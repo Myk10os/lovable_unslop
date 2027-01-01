@@ -70,6 +70,7 @@ Each category file holds rules learned from sources. Each rule notes its source 
 47. motion_ui_interface reel: six UX laws side by side (closure peek, figure-ground backdrop, banner blindness, lookup-first forms, connected steppers, choice overload) (Oct 2026)
 48. shiv.remastered reel: page transitions with the View Transitions API, no library (crossfade, shared element, stagger, reduced motion fade) (Dec 2026)
 49. jesserurka reel: Apple's guidelines and WWDC talks turned into Claude skills (look and apps, motion and web); repos inferred (Oct 2026)
+50. aiwithrone post: Meaghan Choi's Claude Code design workflow (five options side by side, human picks, review the result, AI has no taste) (Dec 2026)
 
 ## Planned skill split (from sources 09 and our plan)
 - Always-on instructions: the core anti-slop rules and slop-signals list.

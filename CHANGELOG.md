@@ -1,5 +1,8 @@
 # Changelog
 
+## 2027-01-01
+- Source 50: new "Options first, then pick" section in verification.md; the source 31 "no variants" rule now says it is about what ships, so a throwaway options page the person asked for is allowed. New rule to flag a request that works against the goal. unslop-verify updated. Re-import unslop-verify.
+
 ## 2026-12-31 (update 11)
 - Source 49: HIG review skills added to references.md. No rule changes; nothing to re-import.
 
