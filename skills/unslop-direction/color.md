@@ -18,6 +18,7 @@
 - On dark themes, show depth with surface steps and hairline borders, not shadows.
 ## Neutrals, saturation and meaning
 - Tint the neutrals: build the greys with a small amount of the brand hue (a blue product gets slightly blue greys) instead of pure grey, so surfaces and text feel part of the same palette.
+- Quick check for a grey: look at the last two digits of its hex code. If red, green and blue are all equal (#6E6E6E, #888888, #333333), it is a dead grey. For a cool palette, nudge the blue channel two to six steps above red and green (#6E6E73, #86868B, #1D1D1F, #F5F5F7). For a warm palette, nudge red instead. At normal saturation the two look alike; the tint only shows when you compare them side by side, which is the point.
 - One temperature: all neutrals on a screen are either warm or cool. A warm beige card on a cool grey page looks dirty.
 - Saturation is a budget. Full-strength color goes to the one or two things that matter on a screen (the primary action, a critical alert icon). Secondary buttons, tags and badges use pale tints or neutrals. Nine saturated buttons means none of them stands out.
 - Color the detail, not the box: an error or warning gets a colored icon or a thin colored mark on a neutral card, not a solid red or yellow banner. Destructive buttons in lists are pale red with red text; save the solid red button for the confirm step.

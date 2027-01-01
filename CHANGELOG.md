@@ -1,5 +1,8 @@
 # Changelog
 
+## 2027-01-01 (update 4)
+- Source 53: hex check for dead greys and an example cool grey set added to the tinted neutrals rule in color.md; quick flag in unslop-audit. Re-import unslop-direction and unslop-audit.
+
 ## 2027-01-01 (update 3)
 - Source 52: four pricing rules in patterns.md (pricing in the product's concept, one treatment for the recommended plan, animate only the digits on the billing toggle, name the pattern when prompting); getlayers.ai added to references.md. Re-import unslop-direction.
 

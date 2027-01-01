@@ -73,6 +73,7 @@ Each category file holds rules learned from sources. Each rule notes its source 
 50. aiwithrone post: Meaghan Choi's Claude Code design workflow (five options side by side, human picks, review the result, AI has no taste) (Dec 2026)
 51. strategyfox reel: ten states to design before shipping (empty, loading, error, offline, slow network, no results, permission denied, session expired, form validation, success) (Oct 2026)
 52. thedzianis reel: six pricing sections that don't look AI-made (ticket coverflow, 1-bit desktop, hopping light, digit swap, halftone cards, aurora plan) (Dec 2026)
+53. metic.studio reel: Apple's gray is blue (#6E6E73 vs #6E6E6E, four main tinted greys, check the last two digits) (Jan 2027)
 
 ## Planned skill split (from sources 09 and our plan)
 - Always-on instructions: the core anti-slop rules and slop-signals list.
