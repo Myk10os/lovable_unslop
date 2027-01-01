@@ -1,5 +1,8 @@
 # Changelog
 
+## 2026-12-31 (update 11)
+- Source 49: HIG review skills added to references.md. No rule changes; nothing to re-import.
+
 ## 2026-12-31 (update 10)
 - Source 48: View Transitions API rules (crossfade, shared element names, staggered arrival, reduced-motion fade) in states-motion.md; one line in unslop-motion. Re-import unslop-motion.
 

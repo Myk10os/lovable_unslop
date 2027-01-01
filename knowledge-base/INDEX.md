@@ -69,6 +69,7 @@ Each category file holds rules learned from sources. Each rule notes its source 
 46. shiv.remastered reel: 8 color rules on one dashboard (tinted neutrals, one temperature, background not borders, saturation budget, color the detail, repeat the accent, same meaning same color, colors that agree) (Dec 2026)
 47. motion_ui_interface reel: six UX laws side by side (closure peek, figure-ground backdrop, banner blindness, lookup-first forms, connected steppers, choice overload) (Oct 2026)
 48. shiv.remastered reel: page transitions with the View Transitions API, no library (crossfade, shared element, stagger, reduced motion fade) (Dec 2026)
+49. jesserurka reel: Apple's guidelines and WWDC talks turned into Claude skills (look and apps, motion and web); repos inferred (Oct 2026)
 
 ## Planned skill split (from sources 09 and our plan)
 - Always-on instructions: the core anti-slop rules and slop-signals list.
