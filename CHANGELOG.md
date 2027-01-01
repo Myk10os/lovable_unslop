@@ -1,5 +1,8 @@
 # Changelog
 
+## 2027-01-01 (update 5)
+- Source 54: three nav rules in components.md (about five top links with the rest in the footer, labels on nav icons, flat dropdowns with a See all link); quick flags in unslop-audit. Re-import unslop-components and unslop-audit.
+
 ## 2027-01-01 (update 4)
 - Source 53: hex check for dead greys and an example cool grey set added to the tinted neutrals rule in color.md; quick flag in unslop-audit. Re-import unslop-direction and unslop-audit.
 

@@ -30,6 +30,9 @@
 - Beside the form, a numbered "what happens next" list (01 Tell us about one line, 02 ..., 03 ...). [15]
 ## Navigation
 - Two-level nav: the active parent tab takes the sub-nav's color so parent and children read as one unit. [15]
+- Keep a site's top nav to about five links: the pages most visitors came for plus one action button. Move the rest (Home, Blog, Team, FAQ, Careers, legal pages) to the footer. The logo already goes home, so a Home link is not needed. [54]
+- Icons in a nav or tab bar always get a short text label. An icon alone only works for a few universal symbols (search, close, menu, cart), and even those need an aria-label. [54]
+- Dropdowns stay flat: one short list (about three to seven items), then a divider and a "See all" link to the full page. No menus opening inside menus. If there is more, use a full-width panel with grouped columns or a dedicated page. [47, 54]
 ## Promo modals
 - Structure: image, big value line, one muted support line, condition chips (min order), deadline line with a small accent dot, primary CTA naming the outcome, muted "Not now". [16]
 - Turn conditions and fine print into small neutral chips instead of paragraphs. [16]
