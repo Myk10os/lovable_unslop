@@ -29,7 +29,7 @@
 - Spinners where a skeleton would show the layout, and spinners after simple actions like a like or toggle (should be optimistic). [08]
 - Slow, symmetrical close animations (closing as slow as opening). [08]
 - Lists that appear all at once, or buttons with no pressed state. [02, 08]
-- The default AI landing page: dark purple or blue diagonal gradient hero, small square logo, generic two-part headline, purple CTA. [09]
+- The default AI landing page: dark purple or blue diagonal gradient hero, small square logo, generic two-part headline ("Supercharge your workflow with AI"), a white or purple pill CTA, then three identical icon cards. If you swap the logo and cannot tell three sites apart, it is this. [09, 57]
 - Interchangeable headlines that could sit on any product's site. [09]
 - Box inside a box: a padded white card wrapping an image that already has its own tile. [10]
 - Every piece of content wrapped in a bordered or shadowed card. [10]

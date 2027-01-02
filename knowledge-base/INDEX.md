@@ -77,6 +77,7 @@ Each category file holds rules learned from sources. Each rule notes its source 
 54. kostyrko.design reel: your nav doesn't need these three (nine menu items, unlabeled icons, nested dropdowns) (Jan 2027)
 55. arshan.adili reel: who to study for each part of your app (Apple, Duolingo, Linear, Pentagram, Muji, Airbnb, Aesop, Notion) (Nov 2026)
 56. anurag.builds post: ten "premium website" prompts, filed as a counter-example (role plus adjectives, no facts) (Jan 2027)
+57. rozgaarrhythms reel: Juice-1, MagicPath's "design taste" model; every AI site looks the same (self-reported 92% vs 67% benchmark) (Dec 2026)
 
 ## Planned skill split (from sources 09 and our plan)
 - Always-on instructions: the core anti-slop rules and slop-signals list.

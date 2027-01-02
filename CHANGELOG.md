@@ -1,5 +1,8 @@
 # Changelog
 
+## 2027-01-02 (update 2)
+- Source 57: default AI landing page signal in slop-signals.md now names the repeated headline and identical cards; Juice-1 added to references.md with the self-reported benchmark caveat. Re-import unslop-audit and unslop-direction.
+
 ## 2027-01-02
 - Source 56: new "Writing the brief for an AI builder" section in verification.md (facts, concrete direction, must-haves, avoid list, Done when checks; role-and-adjective prompts named as a cause of the AI look); step 0 in unslop-verify. Re-import unslop-verify.
 
