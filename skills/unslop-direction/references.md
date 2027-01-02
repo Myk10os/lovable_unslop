@@ -20,6 +20,17 @@ Before designing a page, look at 3 to 5 real examples of the same page type and 
 - Motion, gestures and app states: 60fps.design, hoverstat.es.
 - Social images, app store screenshots or icons: recent.design.
 
+## Who to study for which job
+Look at these for the idea behind each one, then express it in your own brand kit. Never copy their exact look.
+- Motion and product storytelling: Apple's product pages.
+- Onboarding: Duolingo (one small step per screen, progress you can feel, a win early).
+- App UI: Linear (dense but calm, keyboard first, quiet chrome).
+- Typography: Pentagram's project pages (type carries the brand).
+- Restraint: Muji (fewer things, more space, plain words).
+- Search and filters: Airbnb (a search box inside the filters, suggested filters first, a live result count on the button).
+- Art direction and photography: Aesop (one calm, styled photo per section, lots of space).
+- Calm workspace UI: Notion. For data-heavy dashboards, follow patterns.md and data-display.md.
+
 ## Blocked for the cloud browser
 land-book.com (blocked again in Dec 2026), fontsinuse.com, siteinspire.com (open them in your own browser).
 

@@ -1,5 +1,8 @@
 # Changelog
 
+## 2027-01-01 (update 6)
+- Source 55: new "Who to study for which job" list in references.md. Reference file only (unslop-direction, already pending).
+
 ## 2027-01-01 (update 5)
 - Source 54: three nav rules in components.md (about five top links with the rest in the footer, labels on nav icons, flat dropdowns with a See all link); quick flags in unslop-audit. Re-import unslop-components and unslop-audit.
 
