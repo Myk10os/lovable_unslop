@@ -76,6 +76,7 @@ Each category file holds rules learned from sources. Each rule notes its source 
 53. metic.studio reel: Apple's gray is blue (#6E6E73 vs #6E6E6E, four main tinted greys, check the last two digits) (Jan 2027)
 54. kostyrko.design reel: your nav doesn't need these three (nine menu items, unlabeled icons, nested dropdowns) (Jan 2027)
 55. arshan.adili reel: who to study for each part of your app (Apple, Duolingo, Linear, Pentagram, Muji, Airbnb, Aesop, Notion) (Nov 2026)
+56. anurag.builds post: ten "premium website" prompts, filed as a counter-example (role plus adjectives, no facts) (Jan 2027)
 
 ## Planned skill split (from sources 09 and our plan)
 - Always-on instructions: the core anti-slop rules and slop-signals list.

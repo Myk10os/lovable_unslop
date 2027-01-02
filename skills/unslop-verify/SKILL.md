@@ -17,6 +17,8 @@ Done means tested, not written. Never report a feature as done, working or fixed
 
 ## Before building
 
+0. If you are writing the prompt yourself, write a brief, not a role and adjectives: facts about the product and audience, the brand kit and concept in concrete words, must-haves, an avoid list and the "Done when" checks. Words like premium, luxury, world-class and compelling add nothing.
+
 1. Write a short spec for the feature in `specs/<feature>.md` with a "Done when" checklist of 3 to 7 plain checks a stranger could test.
 2. Always include these three:
    - Fits a 375px phone screen: no sideways scroll, the main button fully visible.

@@ -28,3 +28,11 @@ Adapted for design work from a widely used CLAUDE.md that sets four working rule
 - Build only the chosen option into the real page, then delete the options page so the variants never ship.
 - Skip this for small or clear changes. It is worth the extra work only when the direction is genuinely open.
 - Review the finished result, not the build chat: look at the preview or screenshots and ask who it is for, what it is trying to say, whether it matches the design system, and whether the copy has been read through. [50]
+
+## Writing the brief for an AI builder [52, 56]
+A prompt made of a role and adjectives ("Act as a world-class designer, make it premium, compelling and modern") gives the generic AI look, because it names no facts and every adjective points at the average. Write a brief instead:
+- Facts first: what the product does, who it is for, what they should do on this page, and one or two real proof points (numbers, customers, a quote you actually have).
+- The direction in concrete words: the brand kit (color, fonts, motif), the one concept, and named patterns ("ticket coverflow pricing", "a comparison table inside an app window") instead of "premium" or "luxury". [52]
+- Must-haves and an avoid list (for example: no gradient blobs, no three identical feature cards, no "Trusted by innovators").
+- "Done when" checks a stranger could test (fits a 375px phone, empty and error states, works with the keyboard). [25]
+- Keep it a brief, not a pixel spec. Exact sizes and rough sketches get copied literally. [50]

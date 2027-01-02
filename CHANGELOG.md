@@ -1,5 +1,8 @@
 # Changelog
 
+## 2027-01-02
+- Source 56: new "Writing the brief for an AI builder" section in verification.md (facts, concrete direction, must-haves, avoid list, Done when checks; role-and-adjective prompts named as a cause of the AI look); step 0 in unslop-verify. Re-import unslop-verify.
+
 ## 2027-01-01 (update 6)
 - Source 55: new "Who to study for which job" list in references.md. Reference file only (unslop-direction, already pending).
 
